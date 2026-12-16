@@ -106,6 +106,7 @@ dialog::backdrop{background:transparent}
 .card.fave li::before{background:var(--berry)}
 .tag{position:absolute;top:-16px;right:20px;background:var(--berry);color:#fff;padding:6px 16px;border-radius:999px;font-size:20px;transform:rotate(4deg)}
 .card .btn{margin-top:auto}
+.ebb{display:inline-block;align-self:flex-start;background:var(--blush);color:var(--berry);font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;transform:rotate(-2deg);box-shadow:0 3px 0 rgba(184,58,94,.18)}.card.fave .ebb{background:var(--berry);color:#fff}.tier .ebb{grid-column:1/-1;justify-self:start;font-size:13px;padding:4px 10px}.calc .ebline{margin:10px 0 0}.res .ebres strong{color:var(--berry)}
 .card.fave .btn{background:var(--berry)}.card.fave .btn:hover{background:#fff;color:var(--navy)}
 .mini{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--rose);border-radius:var(--r);padding:22px 28px}
 .mini .fun{font-size:30px;color:var(--navy)}
@@ -252,7 +253,10 @@ footer a{color:var(--rose)}
         <div class="res">
           <div><span>Per person</span><strong id="pp"></strong></div>
           <div><span>Group total</span><strong id="tot"></strong></div>
+          <div class="ebres" data-ebres style="display:none"><span>Early bird per person</span><strong id="ebpp"></strong></div>
+          <div class="ebres" data-ebres style="display:none"><span>Early bird total</span><strong id="ebtot"></strong></div>
         </div>
+        <p class="ebline" id="ebline" style="display:none"><span class="ebb" id="ebcalc"></span></p>
         <p class="save" id="save"></p>
         <a class="btn" href="#book" style="margin-top:10px;width:100%">Book for my group</a>
       </div>
@@ -305,7 +309,7 @@ footer a{color:var(--rose)}
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[ch]);
 const get = (o, p) => p.split(".").reduce((a, k) => a == null ? a : a[k], o);
-const money = n => "$" + Number(n).toLocaleString();
+const money = n => { n = Math.round(Number(n) * 100) / 100; return "$" + n.toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); };
 
 // nav
 const menu = $(".menu"), ul = $("#nav");
@@ -360,7 +364,8 @@ function render(C){
   lb.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1)); });
 
   // packages
-  $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div><ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book">Book ' + esc(k.name) + "</a></article>").join("");
+  const EB = !!(C.early_bird && C.early_bird.show), EBpct = +(C.early_bird && C.early_bird.percent) || 15, EBmax = +(C.early_bird && C.early_bird.max_group) || 5, ebp = x => x * (1 - EBpct / 100);
+  $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div>" + (EB ? '<span class="ebb">with early bird ' + money(ebp(k.price)) + "</span>" : "") + "<ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book">Book ' + esc(k.name) + "</a></article>").join("");
   document.querySelectorAll("[data-eb]").forEach(e => e.style.display = C.early_bird && C.early_bird.show ? "" : "none");
   $("#mini").style.display = C.mini && C.mini.show ? "" : "none";
 
@@ -373,7 +378,11 @@ function render(C){
     $("#pp").textContent = money(per); $("#tot").textContent = money(per * n);
     const base = multi ? T[0].multiple_spots : T[0].one_spot, next = T.find(x => x.from > n);
     $("#save").textContent = per < base ? "Everyone saves " + money(base - per) + " compared to small-group pricing." : next ? "Add " + (next.from - n) + " more to unlock the group discount." : "";
-    $("#tiers").innerHTML = '<div class="tier head2"><span>Group size</span><span>One spot</span><span>Multiple spots</span></div>' + T.map(x => '<div class="tier' + (x === t ? " on" : "") + '"><span>' + esc(x.label) + "</span><b>" + money(x.one_spot) + "</b><b>" + money(x.multiple_spots) + "</b></div>").join("");
+    $("#tiers").innerHTML = '<div class="tier head2"><span>Group size</span><span>One spot</span><span>Multiple spots</span></div>' + T.map(x => '<div class="tier' + (x === t ? " on" : "") + '"><span>' + esc(x.label) + "</span><b>" + money(x.one_spot) + "</b><b>" + money(x.multiple_spots) + "</b>" + (EB && x.from <= EBmax ? '<span class="ebb">with early bird' + (x.to > EBmax ? " (" + (x.from === EBmax ? "" : x.from + " to ") + EBmax + " grads)" : "") + ": " + money(ebp(x.one_spot)) + " / " + money(ebp(x.multiple_spots)) + "</span>" : "") + "</div>").join("");
+    const ebOn = EB && n <= EBmax;
+    document.querySelectorAll("[data-ebres]").forEach(e => e.style.display = ebOn ? "" : "none");
+    $("#ebline").style.display = ebOn ? "" : "none";
+    if (ebOn) { $("#ebpp").textContent = money(ebp(per)); $("#ebtot").textContent = money(ebp(per) * n); $("#ebcalc").textContent = "early bird " + EBpct + "% off for groups up to " + EBmax; }
     $("#one").setAttribute("aria-pressed", !multi); $("#multi").setAttribute("aria-pressed", multi);
   }
   $("#minus").addEventListener("click", () => { n = Math.max(2, n - 1); calc(); });

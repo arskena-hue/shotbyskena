@@ -59,6 +59,8 @@ content:
           - { name: show, label: Show the banner, type: boolean }
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: text }
+          - { name: percent, label: Percent off (number), type: number }
+          - { name: max_group, label: Biggest group that gets it, type: number }
       - { name: packages_note, label: Note above packages, type: text }
       - name: packages
         label: Packages
