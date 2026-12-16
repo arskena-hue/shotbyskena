@@ -51,6 +51,7 @@
     "Rubenstein Library",
     "BC Plaza",
     "Perkins Library",
+    "E-Quad",
     "Duke Gardens",
     "Around Campus"
   ],
@@ -93,7 +94,7 @@
     },
     {
       "image": "images/james-119.jpg",
-      "location": "Around Campus"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-283.jpg",
@@ -201,7 +202,7 @@
     },
     {
       "image": "images/james-089.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/ana-441.jpg",
@@ -213,7 +214,7 @@
     },
     {
       "image": "images/james-095.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/megan-213.jpg",
@@ -229,7 +230,7 @@
     },
     {
       "image": "images/james-108.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/megan-226.jpg",
@@ -237,7 +238,7 @@
     },
     {
       "image": "images/james-115.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/megan-227.jpg",
@@ -257,7 +258,7 @@
     },
     {
       "image": "images/megan-134.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/megan-229.jpg",
@@ -273,7 +274,7 @@
     },
     {
       "image": "images/megan-137.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/megan-234.jpg",
@@ -281,7 +282,7 @@
     },
     {
       "image": "images/megan-147.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/eliza-338.jpg",
