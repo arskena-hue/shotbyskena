@@ -438,6 +438,11 @@
       "location": "Outside Chapel"
     }
   ],
+  "early_bird": {
+    "show": true,
+    "title": "early bird 15% off",
+    "text": "Book a solo session or a group of up to 5 by February 1, 2027, and take 15% off."
+  },
   "packages_note": "Every session includes a few sneak-peek edits within 72 hours so you can check the look, and your full gallery within 2 weeks.",
   "packages": [
     {

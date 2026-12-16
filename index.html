@@ -119,6 +119,7 @@ dialog::backdrop{background:transparent}
 .tier.on{background:#fff;color:var(--navy)}
 .tier b{font-family:Fredoka,sans-serif;font-size:22px}
 .tier.head2{background:none;padding-top:0;padding-bottom:0;font-size:14px;font-weight:700;opacity:.85}
+.eb{display:flex;gap:14px;align-items:center;background:var(--raspberry);color:#fff;border-radius:var(--r);padding:16px 22px;margin:0 0 26px;box-shadow:0 6px 0 rgba(28,45,107,.15)}.eb .fun{font-size:26px;flex:none;max-width:45%;line-height:1.1}#groups .eb{background:var(--cream);color:var(--navy)}#groups .eb .fun{color:var(--raspberry)}.eb p{margin:0;font-weight:700}@media(max-width:640px){.eb{flex-direction:column;align-items:flex-start;gap:4px}.eb .fun{max-width:none}}
 .calc{background:var(--cream);color:var(--ink);border-radius:var(--r);padding:28px}
 .calc h3{font-size:26px}
 .calc label{display:block;font-weight:800;margin:18px 0 8px}
@@ -223,6 +224,7 @@ footer a{color:var(--rose)}
         <div><span class="kicker fun">solo sessions</span><h2>Packages</h2></div>
         <p data-t="packages_note"></p>
       </div>
+      <div class="eb reveal" data-eb style="display:none"><span class="fun" data-t="early_bird.title"></span><p data-t="early_bird.text"></p></div>
       <div class="pk" id="pk"></div>
       <div class="mini reveal" id="mini">
         <div><span class="fun" data-t="mini.title"></span><p data-t="mini.text"></p></div>
@@ -234,6 +236,7 @@ footer a{color:var(--rose)}
   <section id="groups">
     <div class="wrap gwrap">
       <div class="reveal">
+        <div class="eb" data-eb style="display:none"><span class="fun" data-t="early_bird.title"></span><p data-t="early_bird.text"></p></div>
         <span class="kicker fun" style="color:#fff">bring the crew</span>
         <h2>Group sessions</h2>
         <p style="margin-top:14px;font-size:18px" data-t="groups.intro"></p>
@@ -358,6 +361,7 @@ function render(C){
 
   // packages
   $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div><ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book">Book ' + esc(k.name) + "</a></article>").join("");
+  document.querySelectorAll("[data-eb]").forEach(e => e.style.display = C.early_bird && C.early_bird.show ? "" : "none");
   $("#mini").style.display = C.mini && C.mini.show ? "" : "none";
 
   // groups

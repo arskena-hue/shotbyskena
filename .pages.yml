@@ -52,6 +52,13 @@ content:
             type: select
             options:
               values: [Outside Chapel, Chapel Drive, Rubenstein Library, BC Plaza, E-Quad, Duke Gardens]
+      - name: early_bird
+        label: Early bird banner
+        type: object
+        fields:
+          - { name: show, label: Show the banner, type: boolean }
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
       - { name: packages_note, label: Note above packages, type: text }
       - name: packages
         label: Packages
