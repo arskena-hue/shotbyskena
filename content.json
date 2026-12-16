@@ -66,51 +66,7 @@
       "location": "Rubenstein Library"
     },
     {
-      "image": "images/daniel-024.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/eliza-363.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/ana-457.jpg",
-      "location": "Duke Gardens"
-    },
-    {
       "image": "images/megan-176.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/claudia-040.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/james-119.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/eliza-283.jpg",
-      "location": "Rubenstein Library"
-    },
-    {
-      "image": "images/megan-212.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/ana-498.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/claudia-073.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/eliza-375.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/megan-184.jpg",
       "location": "Outside Chapel"
     },
     {
@@ -118,227 +74,23 @@
       "location": "BC Plaza"
     },
     {
-      "image": "images/daniel-005.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/claudia-025.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/daniel-012.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/daniel-000.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/claudia-029.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/claudia-026.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/daniel-014.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/daniel-018.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/claudia-034.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/claudia-055.jpg",
-      "location": "Duke Gardens"
-    },
-    {
-      "image": "images/claudia-071.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/daniel-020.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/claudia-037.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/daniel-023.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/claudia-062.jpg",
-      "location": "Duke Gardens"
-    },
-    {
-      "image": "images/claudia-074.jpg",
-      "location": "Rubenstein Library"
-    },
-    {
-      "image": "images/megan-206.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/claudia-063.jpg",
-      "location": "Duke Gardens"
-    },
-    {
-      "image": "images/claudia-076.jpg",
-      "location": "Rubenstein Library"
-    },
-    {
       "image": "images/james-089.jpg",
       "location": "E-Quad"
     },
     {
-      "image": "images/ana-441.jpg",
+      "image": "images/daniel-024.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-457.jpg",
       "location": "Duke Gardens"
     },
     {
-      "image": "images/megan-172.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/james-095.jpg",
-      "location": "E-Quad"
-    },
-    {
-      "image": "images/megan-213.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/ana-452.jpg",
-      "location": "Duke Gardens"
-    },
-    {
-      "image": "images/megan-174.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/james-108.jpg",
-      "location": "E-Quad"
-    },
-    {
-      "image": "images/megan-226.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/james-115.jpg",
-      "location": "E-Quad"
-    },
-    {
-      "image": "images/megan-227.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/ana-460.jpg",
-      "location": "Duke Gardens"
-    },
-    {
-      "image": "images/megan-178.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/ana-473.jpg",
-      "location": "Duke Gardens"
-    },
-    {
-      "image": "images/megan-134.jpg",
-      "location": "E-Quad"
-    },
-    {
-      "image": "images/megan-229.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/ana-486.jpg",
-      "location": "Duke Gardens"
-    },
-    {
-      "image": "images/megan-193.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/megan-137.jpg",
-      "location": "E-Quad"
-    },
-    {
-      "image": "images/megan-234.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/megan-147.jpg",
-      "location": "E-Quad"
-    },
-    {
-      "image": "images/eliza-338.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/eliza-236.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/megan-157.jpg",
-      "location": "E-Quad"
-    },
-    {
-      "image": "images/eliza-341.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/eliza-263.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/eliza-305.jpg",
+      "image": "images/eliza-283.jpg",
       "location": "Rubenstein Library"
     },
     {
-      "image": "images/eliza-358.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/eliza-268.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/eliza-272.jpg",
-      "location": "Outside Chapel"
-    },
-    {
-      "image": "images/eliza-307.jpg",
-      "location": "Rubenstein Library"
-    },
-    {
-      "image": "images/eliza-309.jpg",
-      "location": "Rubenstein Library"
-    },
-    {
-      "image": "images/eliza-382.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/eliza-284.jpg",
-      "location": "Rubenstein Library"
-    },
-    {
-      "image": "images/eliza-312.jpg",
-      "location": "Rubenstein Library"
-    },
-    {
-      "image": "images/eliza-386.jpg",
-      "location": "Chapel Drive"
-    },
-    {
-      "image": "images/eliza-416.jpg",
+      "image": "images/james-119.jpg",
       "location": "Outside Chapel"
     },
     {
@@ -346,11 +98,311 @@
       "location": "BC Plaza"
     },
     {
+      "image": "images/james-095.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/eliza-363.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-055.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/claudia-074.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/ana-498.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/eliza-331.jpg",
+      "location": "BC Plaza"
+    },
+    {
+      "image": "images/james-108.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/claudia-040.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-062.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/claudia-076.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/claudia-073.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/eliza-333.jpg",
+      "location": "BC Plaza"
+    },
+    {
+      "image": "images/james-115.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/megan-212.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-063.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/eliza-305.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/megan-184.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/megan-134.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/eliza-375.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-441.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/eliza-307.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/claudia-025.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/megan-137.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/daniel-005.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-452.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/eliza-309.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/daniel-012.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/megan-147.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/claudia-029.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-460.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/eliza-284.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/daniel-000.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/megan-157.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/claudia-034.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-473.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/eliza-312.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/claudia-026.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-192.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/claudia-037.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-486.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/eliza-316.jpg",
+      "location": "Rubenstein Library"
+    },
+    {
+      "image": "images/daniel-014.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-203.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/megan-206.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/daniel-018.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-222.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/megan-213.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-071.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-240.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/megan-226.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/daniel-020.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-255.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/megan-227.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/daniel-023.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-256.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/megan-229.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/megan-172.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-259.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/megan-234.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/megan-174.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-265.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/eliza-338.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/megan-178.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-273.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/eliza-341.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/megan-193.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-278.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/eliza-358.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-236.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-284.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/eliza-382.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-263.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-289.jpg",
+      "location": "E-Quad"
+    },
+    {
+      "image": "images/eliza-386.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-268.jpg",
+      "location": "Outside Chapel"
+    },
+    {
       "image": "images/eliza-392.jpg",
       "location": "Chapel Drive"
     },
     {
-      "image": "images/eliza-435.jpg",
+      "image": "images/eliza-272.jpg",
       "location": "Outside Chapel"
     },
     {
@@ -358,7 +410,7 @@
       "location": "Chapel Drive"
     },
     {
-      "image": "images/ana-494.jpg",
+      "image": "images/eliza-416.jpg",
       "location": "Outside Chapel"
     },
     {
@@ -366,20 +418,72 @@
       "location": "Chapel Drive"
     },
     {
+      "image": "images/eliza-435.jpg",
+      "location": "Outside Chapel"
+    },
+    {
       "image": "images/eliza-411.jpg",
       "location": "Chapel Drive"
     },
     {
-      "image": "images/eliza-316.jpg",
-      "location": "Rubenstein Library"
+      "image": "images/ana-494.jpg",
+      "location": "Outside Chapel"
     },
     {
-      "image": "images/eliza-331.jpg",
-      "location": "BC Plaza"
+      "image": "images/hannah-jason-002.jpg",
+      "location": "Chapel Drive"
     },
     {
-      "image": "images/eliza-333.jpg",
-      "location": "BC Plaza"
+      "image": "images/hannah-jason-093.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-021.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/hannah-jason-096.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-027.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/hannah-jason-107.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-056.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/hannah-jason-126.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-062.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/hannah-jason-151.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-169.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-177.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-186.jpg",
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/hannah-jason-297.jpg",
+      "location": "Outside Chapel"
     }
   ],
   "packages_note": "Every session includes a few sneak-peek edits within 72 hours so you can check the look, and your full gallery within 2 weeks.",
