@@ -516,7 +516,7 @@
     },
     {
       "title": "Hold",
-      "text": "Pay the $25 deposit to lock in your spot."
+      "text": "Pay a 10% deposit to lock in your spot."
     },
     {
       "title": "Shine",
@@ -525,7 +525,7 @@
   ],
   "reply_time": "I reply to every message within a day.",
   "policies": [
-    "A $25 deposit holds your date and goes toward your package.",
+    "A 10% deposit holds your date and goes toward your package total.",
     "Cancellations need at least 24 hours' notice, or the deposit is kept.",
     "If the weather looks bad, I'll decide whether to reschedule, and you won't lose your deposit.",
     "5 sneak-peek edits within 72 hours, full gallery within 2 weeks.",
