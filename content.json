@@ -1,0 +1,459 @@
+{
+  "logo_text": "shotbyskena",
+  "instagram_handle": "shotbyskena",
+  "booking_link": "",
+  "hero": {
+    "title_start": "Grad photos that feel like",
+    "title_fun_word": "you.",
+    "intro": "Candid, bright and a little bit silly. I photograph Duke grads all over campus, from the Chapel to the Gardens, so you get photos of you and your people actually having fun.",
+    "sticker": "class of 2027",
+    "photo_back": "images/megan-228.jpg",
+    "photo_front": "images/eliza-306.jpg"
+  },
+  "banner_words": [
+    "class of 2027",
+    "cap toss",
+    "pop the bubbly",
+    "bring the crew",
+    "chapel drive",
+    "duke gardens",
+    "candid laughs",
+    "you did it"
+  ],
+  "about": {
+    "hello": "hi, i'm skena",
+    "title": "You did the hard part. Now let's celebrate.",
+    "paragraphs": [
+      "I've had a camera in my hands since I was little, and I fell completely in love with photography while shooting a documentary about Nash St Tavern, a small-town bar in Hillsborough. That's still how I shoot: real people, real laughs, nothing stiff.",
+      "My grad sessions are relaxed and easy. Bring your friends, bring the champagne, bring the outfit change. I'll guide the poses so you never feel awkward, and catch the candid moments in between."
+    ],
+    "photo": "images/megan-212.jpg"
+  },
+  "reviews": [
+    {
+      "quote": "Love them! Really happy with the editing.",
+      "who": "Grad client"
+    },
+    {
+      "quote": "They are gorgeous, thank you so much!",
+      "who": "Grad client"
+    },
+    {
+      "quote": "I love the lighting.",
+      "who": "Grad client"
+    }
+  ],
+  "portfolio_title": "Pick your spot on campus",
+  "photos": [
+    {
+      "image": "images/megan-228.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-058.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/eliza-306.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/megan-195.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/daniel-024.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-363.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-457.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/megan-176.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/claudia-040.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/james-119.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-283.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/megan-212.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-498.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/claudia-073.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-375.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/megan-184.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/daniel-005.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-025.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/daniel-012.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/daniel-000.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/claudia-029.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-026.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/daniel-014.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/daniel-018.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/claudia-034.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-055.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/claudia-071.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/daniel-020.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/claudia-037.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/daniel-023.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/claudia-062.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/claudia-074.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/megan-206.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/claudia-063.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/claudia-076.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/james-089.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/ana-441.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/megan-172.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/james-095.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/megan-213.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-452.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/megan-174.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/james-108.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/megan-226.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/james-115.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/megan-227.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-460.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/megan-178.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/ana-473.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/megan-134.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/megan-229.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-486.jpg",
+      "location": "Duke Gardens"
+    },
+    {
+      "image": "images/megan-193.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/megan-137.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/megan-234.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/megan-147.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-338.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-236.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/megan-157.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-341.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-263.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-305.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-358.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-268.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-272.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-307.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-309.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-382.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-284.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-312.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-386.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-416.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-321.jpg",
+      "location": "Around Campus"
+    },
+    {
+      "image": "images/eliza-392.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-435.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-397.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/ana-494.jpg",
+      "location": "Chapel Arches"
+    },
+    {
+      "image": "images/eliza-407.jpg",
+      "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-411.jpg",
+      "location": "Chapel Drive"
+    }
+  ],
+  "packages_note": "Every session includes a few sneak-peek edits within 72 hours so you can check the look, and your full gallery within 2 weeks.",
+  "packages": [
+    {
+      "name": "Classic",
+      "price": 175,
+      "favorite": false,
+      "includes": [
+        "45 minutes",
+        "1 location",
+        "1 outfit",
+        "20+ edited photos"
+      ]
+    },
+    {
+      "name": "Signature",
+      "price": 250,
+      "favorite": false,
+      "includes": [
+        "1 to 1.5 hours",
+        "2 locations",
+        "Up to 2 outfits",
+        "40+ edited photos"
+      ]
+    },
+    {
+      "name": "Deluxe",
+      "price": 300,
+      "favorite": true,
+      "includes": [
+        "Up to 2 hours",
+        "As many spots as we can fit",
+        "Unlimited outfits",
+        "60+ edited photos"
+      ]
+    }
+  ],
+  "mini": {
+    "show": true,
+    "title": "grad minis · $35",
+    "text": "5 edited photos in front of Duke Chapel. Quick, cute and perfect for your announcement."
+  },
+  "groups": {
+    "intro": "The bigger the group, the more everyone saves. Everyone gets their own solo portraits plus group shots, all in one session.",
+    "tiers": [
+      {
+        "label": "2 to 4 grads",
+        "from": 2,
+        "to": 4,
+        "one_spot": 100,
+        "multiple_spots": 150
+      },
+      {
+        "label": "5 to 9 grads",
+        "from": 5,
+        "to": 9,
+        "one_spot": 75,
+        "multiple_spots": 125
+      },
+      {
+        "label": "10+ grads",
+        "from": 10,
+        "to": 99,
+        "one_spot": 50,
+        "multiple_spots": 100
+      }
+    ]
+  },
+  "booking_steps": [
+    {
+      "title": "Pick",
+      "text": "Choose your package and a date that works."
+    },
+    {
+      "title": "Sign",
+      "text": "Agree to the booking policies right in the form."
+    },
+    {
+      "title": "Hold",
+      "text": "Pay the $25 deposit to lock in your spot."
+    },
+    {
+      "title": "Shine",
+      "text": "Show up, have fun. Sneak peeks in 72 hours."
+    }
+  ],
+  "reply_time": "I reply to every message within a day.",
+  "policies": [
+    "A $25 deposit holds your date and goes toward your package.",
+    "Cancellations need at least 24 hours' notice, or the deposit is kept.",
+    "If the weather looks bad, I'll decide whether to reschedule, and you won't lose your deposit.",
+    "5 sneak-peek edits within 72 hours, full gallery within 2 weeks.",
+    "The remaining balance is due before your gallery is delivered."
+  ],
+  "footer_line": "Grad photography in Durham, NC · Duke University campus"
+}

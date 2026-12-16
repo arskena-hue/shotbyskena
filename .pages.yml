@@ -1,0 +1,95 @@
+media:
+  input: images
+  output: images
+content:
+  - name: site
+    label: Website words & photos
+    type: file
+    path: content.json
+    fields:
+      - { name: logo_text, label: Logo text, type: string }
+      - { name: instagram_handle, label: Instagram handle (no @), type: string }
+      - { name: booking_link, label: Booking link (Cal.com), type: string }
+      - name: hero
+        label: Top of the page
+        type: object
+        fields:
+          - { name: title_start, label: Headline, type: string }
+          - { name: title_fun_word, label: Headline fun word, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - { name: sticker, label: Spinning sticker, type: string }
+          - { name: photo_back, label: Big photo, type: image }
+          - { name: photo_front, label: Small photo, type: image }
+      - { name: banner_words, label: Scrolling banner words, type: string, list: true }
+      - name: about
+        label: About me
+        type: object
+        fields:
+          - { name: hello, label: Small hello line, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: paragraphs, label: Paragraphs, type: text, list: true }
+          - { name: photo, label: Photo, type: image }
+      - name: reviews
+        label: Client reviews
+        type: object
+        list: true
+        fields:
+          - { name: quote, label: Quote, type: text }
+          - { name: who, label: Who said it, type: string }
+      - { name: portfolio_title, label: Portfolio title, type: string }
+      - name: photos
+        label: Portfolio photos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{index}. {location}"
+        fields:
+          - { name: image, label: Photo, type: image }
+          - name: location
+            label: Location
+            type: select
+            options:
+              values: [Chapel Drive, Chapel Arches, Duke Gardens, Around Campus]
+      - { name: packages_note, label: Note above packages, type: text }
+      - name: packages
+        label: Packages
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: price, label: Price ($), type: number }
+          - { name: favorite, label: Mark as fave, type: boolean }
+          - { name: includes, label: What's included, type: string, list: true }
+      - name: mini
+        label: Grad minis
+        type: object
+        fields:
+          - { name: show, label: Show minis, type: boolean }
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - name: groups
+        label: Group pricing
+        type: object
+        fields:
+          - { name: intro, label: Intro text, type: text }
+          - name: tiers
+            label: Price tiers
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: from, label: From (grads), type: number }
+              - { name: to, label: To (grads), type: number }
+              - { name: one_spot, label: "Price per person (one spot)", type: number }
+              - { name: multiple_spots, label: "Price per person (multiple spots)", type: number }
+      - name: booking_steps
+        label: Booking steps
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+      - { name: reply_time, label: Reply time line, type: string }
+      - { name: policies, label: Policies, type: text, list: true }
+      - { name: footer_line, label: Footer line, type: string }
