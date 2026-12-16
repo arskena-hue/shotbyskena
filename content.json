@@ -47,10 +47,8 @@
   "locations": [
     "Outside Chapel",
     "Chapel Drive",
-    "Gothic Reading Room",
     "Rubenstein Library",
     "BC Plaza",
-    "Perkins Library",
     "E-Quad",
     "Duke Gardens"
   ],
@@ -65,7 +63,7 @@
     },
     {
       "image": "images/eliza-306.jpg",
-      "location": "Gothic Reading Room"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/megan-195.jpg",
@@ -305,7 +303,7 @@
     },
     {
       "image": "images/eliza-305.jpg",
-      "location": "Gothic Reading Room"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/eliza-358.jpg",
@@ -321,11 +319,11 @@
     },
     {
       "image": "images/eliza-307.jpg",
-      "location": "Gothic Reading Room"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/eliza-309.jpg",
-      "location": "Perkins Library"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/eliza-382.jpg",
@@ -337,7 +335,7 @@
     },
     {
       "image": "images/eliza-312.jpg",
-      "location": "Perkins Library"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/eliza-386.jpg",
@@ -377,7 +375,7 @@
     },
     {
       "image": "images/eliza-316.jpg",
-      "location": "Perkins Library"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/eliza-331.jpg",
