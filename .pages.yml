@@ -51,7 +51,7 @@ content:
             label: Location
             type: select
             options:
-              values: [Outside Chapel, Chapel Drive, Gothic Reading Room, Rubenstein Library, BC Plaza, Perkins Library, E-Quad, Duke Gardens, Around Campus]
+              values: [Outside Chapel, Chapel Drive, Gothic Reading Room, Rubenstein Library, BC Plaza, Perkins Library, E-Quad, Duke Gardens]
       - { name: packages_note, label: Note above packages, type: text }
       - name: packages
         label: Packages

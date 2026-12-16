@@ -52,8 +52,7 @@
     "BC Plaza",
     "Perkins Library",
     "E-Quad",
-    "Duke Gardens",
-    "Around Campus"
+    "Duke Gardens"
   ],
   "photos": [
     {
@@ -138,7 +137,7 @@
     },
     {
       "image": "images/daniel-000.jpg",
-      "location": "Around Campus"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/claudia-029.jpg",
@@ -154,7 +153,7 @@
     },
     {
       "image": "images/daniel-018.jpg",
-      "location": "Around Campus"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/claudia-034.jpg",
@@ -170,7 +169,7 @@
     },
     {
       "image": "images/daniel-020.jpg",
-      "location": "Around Campus"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/claudia-037.jpg",
@@ -178,7 +177,7 @@
     },
     {
       "image": "images/daniel-023.jpg",
-      "location": "Around Campus"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/claudia-062.jpg",
@@ -294,7 +293,7 @@
     },
     {
       "image": "images/megan-157.jpg",
-      "location": "Around Campus"
+      "location": "E-Quad"
     },
     {
       "image": "images/eliza-341.jpg",
