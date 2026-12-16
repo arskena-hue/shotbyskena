@@ -329,7 +329,8 @@ function render(C){
 
   // portfolio
   const photos = (C.photos || []).filter(p => p && p.image);
-  const locs = ["All", ...new Set(photos.map(p => p.location).filter(Boolean))];
+  const used = new Set(photos.map(p => p.location).filter(Boolean));
+  const locs = ["All", ...(C.locations || []).filter(l => used.has(l)), ...[...used].filter(l => !(C.locations || []).includes(l))];
   let loc = "All", shown = 16, list = [];
   const alt = p => "Duke grad session" + (p.location ? " at " + p.location : "");
   function chips(){ $("#chips").innerHTML = locs.map(l => '<button aria-pressed="' + (l === loc) + '" data-k="' + esc(l) + '">' + esc(l) + "</button>").join(""); }

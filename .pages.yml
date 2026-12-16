@@ -37,6 +37,7 @@ content:
           - { name: quote, label: Quote, type: text }
           - { name: who, label: Who said it, type: string }
       - { name: portfolio_title, label: Portfolio title, type: string }
+      - { name: locations, label: Location filter buttons (in order), type: string, list: true }
       - name: photos
         label: Portfolio photos
         type: object
@@ -50,7 +51,7 @@ content:
             label: Location
             type: select
             options:
-              values: [Chapel Drive, Chapel Arches, Duke Gardens, Around Campus]
+              values: [Outside Chapel, Chapel Drive, Gothic Reading Room, Rubenstein Library, BC Plaza, Perkins Library, Duke Gardens, Around Campus]
       - { name: packages_note, label: Note above packages, type: text }
       - name: packages
         label: Packages

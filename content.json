@@ -44,6 +44,16 @@
     }
   ],
   "portfolio_title": "Pick your spot on campus",
+  "locations": [
+    "Outside Chapel",
+    "Chapel Drive",
+    "Gothic Reading Room",
+    "Rubenstein Library",
+    "BC Plaza",
+    "Perkins Library",
+    "Duke Gardens",
+    "Around Campus"
+  ],
   "photos": [
     {
       "image": "images/megan-228.jpg",
@@ -55,15 +65,15 @@
     },
     {
       "image": "images/eliza-306.jpg",
-      "location": "Around Campus"
+      "location": "Gothic Reading Room"
     },
     {
       "image": "images/megan-195.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/daniel-024.jpg",
-      "location": "Around Campus"
+      "location": "Chapel Drive"
     },
     {
       "image": "images/eliza-363.jpg",
@@ -75,7 +85,7 @@
     },
     {
       "image": "images/megan-176.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/claudia-040.jpg",
@@ -87,7 +97,7 @@
     },
     {
       "image": "images/eliza-283.jpg",
-      "location": "Chapel Arches"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/megan-212.jpg",
@@ -95,11 +105,11 @@
     },
     {
       "image": "images/ana-498.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/claudia-073.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-375.jpg",
@@ -107,7 +117,11 @@
     },
     {
       "image": "images/megan-184.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
+    },
+    {
+      "image": "images/eliza-329.jpg",
+      "location": "BC Plaza"
     },
     {
       "image": "images/daniel-005.jpg",
@@ -115,11 +129,11 @@
     },
     {
       "image": "images/claudia-025.jpg",
-      "location": "Duke Gardens"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/daniel-012.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/daniel-000.jpg",
@@ -131,11 +145,11 @@
     },
     {
       "image": "images/claudia-026.jpg",
-      "location": "Duke Gardens"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/daniel-014.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/daniel-018.jpg",
@@ -151,7 +165,7 @@
     },
     {
       "image": "images/claudia-071.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/daniel-020.jpg",
@@ -171,7 +185,7 @@
     },
     {
       "image": "images/claudia-074.jpg",
-      "location": "Chapel Arches"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/megan-206.jpg",
@@ -183,7 +197,7 @@
     },
     {
       "image": "images/claudia-076.jpg",
-      "location": "Chapel Arches"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/james-089.jpg",
@@ -195,7 +209,7 @@
     },
     {
       "image": "images/megan-172.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/james-095.jpg",
@@ -211,7 +225,7 @@
     },
     {
       "image": "images/megan-174.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/james-108.jpg",
@@ -235,7 +249,7 @@
     },
     {
       "image": "images/megan-178.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/ana-473.jpg",
@@ -255,7 +269,7 @@
     },
     {
       "image": "images/megan-193.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/megan-137.jpg",
@@ -275,7 +289,7 @@
     },
     {
       "image": "images/eliza-236.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/megan-157.jpg",
@@ -287,11 +301,11 @@
     },
     {
       "image": "images/eliza-263.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-305.jpg",
-      "location": "Around Campus"
+      "location": "Gothic Reading Room"
     },
     {
       "image": "images/eliza-358.jpg",
@@ -299,19 +313,19 @@
     },
     {
       "image": "images/eliza-268.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-272.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-307.jpg",
-      "location": "Around Campus"
+      "location": "Gothic Reading Room"
     },
     {
       "image": "images/eliza-309.jpg",
-      "location": "Around Campus"
+      "location": "Perkins Library"
     },
     {
       "image": "images/eliza-382.jpg",
@@ -319,11 +333,11 @@
     },
     {
       "image": "images/eliza-284.jpg",
-      "location": "Chapel Arches"
+      "location": "Rubenstein Library"
     },
     {
       "image": "images/eliza-312.jpg",
-      "location": "Around Campus"
+      "location": "Perkins Library"
     },
     {
       "image": "images/eliza-386.jpg",
@@ -331,11 +345,11 @@
     },
     {
       "image": "images/eliza-416.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-321.jpg",
-      "location": "Around Campus"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-392.jpg",
@@ -343,7 +357,7 @@
     },
     {
       "image": "images/eliza-435.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-397.jpg",
@@ -351,7 +365,7 @@
     },
     {
       "image": "images/ana-494.jpg",
-      "location": "Chapel Arches"
+      "location": "Outside Chapel"
     },
     {
       "image": "images/eliza-407.jpg",
@@ -360,6 +374,18 @@
     {
       "image": "images/eliza-411.jpg",
       "location": "Chapel Drive"
+    },
+    {
+      "image": "images/eliza-316.jpg",
+      "location": "Perkins Library"
+    },
+    {
+      "image": "images/eliza-331.jpg",
+      "location": "BC Plaza"
+    },
+    {
+      "image": "images/eliza-333.jpg",
+      "location": "BC Plaza"
     }
   ],
   "packages_note": "Every session includes a few sneak-peek edits within 72 hours so you can check the look, and your full gallery within 2 weeks.",
