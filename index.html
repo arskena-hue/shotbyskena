@@ -184,6 +184,13 @@ footer a{color:var(--rose)}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal,.grid button{opacity:1;transform:none}.marquee .track{animation:slide 80s linear infinite!important}}
+.popband{position:relative;overflow:hidden;min-height:360px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:#00009C center/cover}
+.popband video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.popband::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,156,.35),rgba(184,58,94,.45))}
+.popband .in2{position:relative;z-index:1;padding:60px 20px}
+.popband h2{color:#fff;font-size:clamp(40px,7vw,80px);margin:0 0 18px;text-shadow:0 3px 0 rgba(0,0,0,.15)}
+.popband .btn{background:#fff;color:var(--navy)}
+@media (prefers-reduced-motion:reduce){.popband video{display:none}}
 </style>
 </head>
 <body>
@@ -300,6 +307,10 @@ footer a{color:var(--rose)}
     </div>
   </section>
 
+  <section class="popband" data-popband style="display:none">
+    <video autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+    <div class="in2"><h2 class="fun" data-t="pop_band.title"></h2><a class="btn" href="#book" data-t="pop_band.button"></a></div>
+  </section>
   <section id="book">
     <div class="wrap">
       <div class="head">
@@ -432,6 +443,7 @@ function render(C){
   if (T.length) calc();
   document.querySelectorAll("[data-link]").forEach(a => { const v = a.dataset.link.split(".").reduce((o, k) => o && o[k], C); if (v) a.dataset.href = v; });
   document.querySelectorAll("a[data-href]").forEach(a => { a.href = a.dataset.href; a.target = "_blank"; a.rel = "noopener"; });
+  { const pb = C.pop_band; const el = document.querySelector("[data-popband]"); if (pb && pb.show && el) { el.style.display = ""; if (pb.poster) el.style.backgroundImage = "url(" + pb.poster + ")"; const v = el.querySelector("video"); if (pb.poster) v.poster = pb.poster; if (pb.video) v.src = pb.video; } }
   if (C.booking_link) document.querySelectorAll('a[href="#book"]').forEach(a => { if (!a.closest("#nav") || a.classList.contains("btn")) { a.href = C.booking_link; a.target = "_blank"; a.rel = "noopener"; } });
 
   $("#steps").innerHTML = (C.booking_steps || []).map((s, i) => '<div class="step reveal"><span class="n fun">' + (i + 1) + "</span><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p></div>").join("");

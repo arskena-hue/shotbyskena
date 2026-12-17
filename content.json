@@ -555,5 +555,12 @@
     "bad weather? i'll reschedule you, deposit safe.",
     "balance is due before your gallery."
   ],
-  "footer_line": "duke grad photos in durham, nc"
+  "footer_line": "duke grad photos in durham, nc",
+  "pop_band": {
+    "show": true,
+    "title": "pop the bubbly 🥂",
+    "button": "Book your session",
+    "video": "images/pop.mp4",
+    "poster": "images/pop.jpg"
+  }
 }

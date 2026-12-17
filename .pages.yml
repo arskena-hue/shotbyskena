@@ -70,6 +70,15 @@ content:
           - { name: text, label: Text, type: text }
           - { name: percent, label: Percent off (number), type: number }
           - { name: max_group, label: Biggest group that gets it, type: number }
+      - name: pop_band
+        label: Champagne video band
+        type: object
+        fields:
+          - { name: show, label: Show it, type: boolean }
+          - { name: title, label: Big text, type: string }
+          - { name: button, label: Button text, type: string }
+          - { name: video, label: Video (mp4), type: file }
+          - { name: poster, label: Still image, type: image }
       - { name: packages_note, label: Note above packages, type: text }
       - name: packages
         label: Packages
