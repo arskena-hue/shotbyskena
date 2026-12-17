@@ -448,7 +448,7 @@
   "early_bird": {
     "show": true,
     "title": "early bird 15% off",
-    "text": "solos + groups up to 4. book by feb 14, shoot anytime this spring.",
+    "text": "15% off solos + groups up to 4, 10% off 5 to 9, 5% off 10+. book by feb 14, shoot anytime this spring.",
     "percent": 15,
     "max_group": 4
   },
@@ -506,21 +506,24 @@
         "from": 2,
         "to": 4,
         "one_spot": 100,
-        "multiple_spots": 150
+        "multiple_spots": 150,
+        "early_bird_percent": 15
       },
       {
         "label": "5 to 9 grads",
         "from": 5,
         "to": 9,
         "one_spot": 75,
-        "multiple_spots": 125
+        "multiple_spots": 125,
+        "early_bird_percent": 10
       },
       {
         "label": "10+ grads",
         "from": 10,
         "to": 99,
         "one_spot": 50,
-        "multiple_spots": 100
+        "multiple_spots": 100,
+        "early_bird_percent": 5
       }
     ],
     "booking_link": "https://cal.com/amelia-skena-hfntbu/group-grad-session"

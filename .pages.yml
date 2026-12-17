@@ -105,6 +105,7 @@ content:
               - { name: to, label: To (grads), type: number }
               - { name: one_spot, label: "Price per person (one spot)", type: number }
               - { name: multiple_spots, label: "Price per person (multiple spots)", type: number }
+              - { name: early_bird_percent, label: Early bird % off for this size, type: number }
       - name: booking_steps
         label: Booking steps
         type: object

@@ -403,7 +403,7 @@ function render(C){
   lb.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1)); });
 
   // packages
-  const EB = !!(C.early_bird && C.early_bird.show), EBpct = +(C.early_bird && C.early_bird.percent) || 15, EBmax = +(C.early_bird && C.early_bird.max_group) || 5, ebp = x => x * (1 - EBpct / 100);
+  const EB = !!(C.early_bird && C.early_bird.show), EBpct = +(C.early_bird && C.early_bird.percent) || 15, EBmax = +(C.early_bird && C.early_bird.max_group) || 5, ebp = x => x * (1 - EBpct / 100), tpct = x => (x && x.early_bird_percent != null) ? +x.early_bird_percent : (x && x.from <= EBmax ? EBpct : 0);
   $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div>" + (EB ? '<span class="ebb">with early bird ' + money(ebp(k.price)) + "</span>" : "") + "<ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book"' + (k.booking_link ? ' data-href="' + esc(k.booking_link) + '"' : "") + '>Book ' + esc(k.name) + "</a></article>").join("");
   document.querySelectorAll("[data-bloom]").forEach(e => e.style.display = C.bloom && C.bloom.show ? "" : "none");
   document.querySelectorAll("[data-eb]").forEach(e => e.style.display = C.early_bird && C.early_bird.show ? "" : "none");
@@ -418,11 +418,11 @@ function render(C){
     $("#pp").textContent = money(per); $("#tot").textContent = money(per * n);
     const base = multi ? T[0].multiple_spots : T[0].one_spot, next = T.find(x => x.from > n);
     $("#save").textContent = per < base ? "Everyone saves " + money(base - per) + " compared to small-group pricing." : next ? "Add " + (next.from - n) + " more to unlock the group discount." : "";
-    $("#tiers").innerHTML = '<div class="tier head2"><span>Group size</span><span>One spot</span><span>Multiple spots</span></div>' + T.map(x => '<div class="tier' + (x === t ? " on" : "") + '"><span>' + esc(x.label) + "</span><b>" + money(x.one_spot) + "</b><b>" + money(x.multiple_spots) + "</b>" + (EB && x.from <= EBmax ? '<span class="ebb">with early bird' + (x.to > EBmax ? " (" + (x.from === EBmax ? "" : x.from + " to ") + EBmax + " grads)" : "") + ": " + money(ebp(x.one_spot)) + " / " + money(ebp(x.multiple_spots)) + "</span>" : "") + "</div>").join("");
-    const ebOn = EB && n <= EBmax;
+    $("#tiers").innerHTML = '<div class="tier head2"><span>Group size</span><span>One spot</span><span>Multiple spots</span></div>' + T.map(x => '<div class="tier' + (x === t ? " on" : "") + '"><span>' + esc(x.label) + "</span><b>" + money(x.one_spot) + "</b><b>" + money(x.multiple_spots) + "</b>" + (EB && tpct(x) > 0 ? '<span class="ebb">early bird ' + tpct(x) + "% off: " + money(x.one_spot * (1 - tpct(x) / 100)) + " / " + money(x.multiple_spots * (1 - tpct(x) / 100)) + "</span>" : "") + "</div>").join("");
+    const P = tpct(t), ebOn = EB && P > 0, eb = v => v * (1 - P / 100);
     document.querySelectorAll("[data-ebres]").forEach(e => e.style.display = ebOn ? "" : "none");
     $("#ebline").style.display = EB ? "" : "none";
-    if (ebOn) { $("#ebpp").textContent = money(ebp(per)); $("#ebtot").textContent = money(ebp(per) * n); } if (EB) $("#ebcalc").textContent = ebOn ? "early bird special: " + EBpct + "% off, you save " + money((per - ebp(per)) * n) : "early bird " + EBpct + "% off is for groups of " + EBmax + " or fewer";
+    if (ebOn) { $("#ebpp").textContent = money(eb(per)); $("#ebtot").textContent = money(eb(per) * n); } if (EB) $("#ebcalc").textContent = ebOn ? "early bird special: " + P + "% off, you save " + money((per - eb(per)) * n) : "no early bird for this group size";
     $("#one").setAttribute("aria-pressed", !multi); $("#multi").setAttribute("aria-pressed", multi);
   }
   $("#minus").addEventListener("click", () => { n = Math.max(2, n - 1); calc(); });
