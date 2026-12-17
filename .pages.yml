@@ -29,6 +29,7 @@ content:
           - { name: title, label: Title, type: string }
           - { name: paragraphs, label: Paragraphs, type: text, list: true }
           - { name: photo, label: Photo, type: image }
+      - { name: reviews_title, label: Reviews heading, type: string }
       - name: reviews
         label: Client reviews
         type: object

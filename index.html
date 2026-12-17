@@ -67,11 +67,21 @@ section{padding:88px 0}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:center}
 .about img{border-radius:var(--r);aspect-ratio:3/2;object-fit:cover;width:100%;transform:rotate(-2deg)}
 .about p{margin-top:16px;font-size:18px}
-.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
-.quotes blockquote{margin:0;background:var(--paper);border-radius:var(--r);padding:24px;font-family:Fredoka,sans-serif;font-size:21px;color:var(--navy);position:relative}
-.quotes blockquote::before{content:"\201C";font-family:Barrio,sans-serif;font-size:64px;color:var(--rose);position:absolute;top:-18px;left:18px;line-height:1}
-.quotes small{display:block;margin-top:10px;font:600 14px Nunito,sans-serif;color:var(--soft)}
-@media(max-width:820px){.about,.quotes{grid-template-columns:minmax(0,1fr)}}
+.rvh{margin-top:64px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.rvh .fun{font-size:30px;color:var(--berry);transform:rotate(-2deg)}.rvh .hearts{color:var(--berry);letter-spacing:3px;font-size:20px}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:26px;padding:10px 4px}
+.quotes blockquote{margin:0;border-radius:18px;padding:40px 26px 24px;font-family:Fredoka,sans-serif;font-size:24px;line-height:1.25;position:relative;box-shadow:0 10px 0 rgba(28,45,107,.12);transition:transform .3s}
+.quotes blockquote:nth-child(3n+1){background:var(--blush);color:var(--navy);transform:rotate(-2.5deg)}
+.quotes blockquote:nth-child(3n+2){background:var(--navy);color:#fff;transform:rotate(1.8deg) translateY(14px)}
+.quotes blockquote:nth-child(3n+3){background:var(--rose);color:var(--navy);transform:rotate(-1deg)}
+.quotes blockquote:hover{transform:rotate(0) scale(1.04)}
+.quotes blockquote::before{content:"\201C";font-family:Barrio,sans-serif;font-size:90px;color:var(--berry);position:absolute;top:-30px;right:18px;line-height:1}
+.quotes blockquote:nth-child(3n+2)::before{color:var(--rose)}
+.quotes blockquote::after{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(255,255,255,.65);transform:rotate(-3deg);border-radius:3px}
+.quotes .stars{display:block;font-size:16px;letter-spacing:3px;color:var(--berry);margin-bottom:10px;font-family:Nunito,sans-serif}
+.quotes blockquote:nth-child(3n+2) .stars{color:var(--rose)}
+.quotes small{display:inline-block;margin-top:16px;font:800 13px Nunito,sans-serif;letter-spacing:.5px;text-transform:lowercase;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.6);color:var(--berry)}
+.quotes blockquote:nth-child(3n+2) small{background:rgba(255,255,255,.15);color:#fff}
+@media(max-width:820px){.about,.quotes{grid-template-columns:minmax(0,1fr)}.quotes{gap:34px}.quotes blockquote:nth-child(3n+2){transform:rotate(1.8deg)}}
 /* portfolio */
 #portfolio{background:var(--paper)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -204,6 +214,7 @@ footer a{color:var(--rose)}
           <h2 data-t="about.title"></h2>
         </div>
       </div>
+      <div class="rvh"><span class="fun" data-t="reviews_title"></span><span class="hearts">♥♥♥♥♥</span></div>
       <div class="quotes" id="quotes"></div>
     </div>
   </section>
@@ -332,7 +343,7 @@ function render(C){
   $("#track").innerHTML = [...w, ...w].map(x => "<span>" + esc(x) + " ·</span>").join("");
 
   $("#abouttext").insertAdjacentHTML("beforeend", (C.about.paragraphs || []).map(p => "<p>" + esc(p) + "</p>").join(""));
-  $("#quotes").innerHTML = (C.reviews || []).map(r => '<blockquote class="reveal">' + esc(r.quote) + "<small>" + esc(r.who) + "</small></blockquote>").join("");
+  $("#quotes").innerHTML = (C.reviews || []).map(r => '<blockquote><span class="stars" aria-label="5 stars">★★★★★</span>' + esc(r.quote) + "<br><small>♥ " + esc(r.who) + "</small></blockquote>").join("");
 
   // portfolio
   const photos = (C.photos || []).filter(p => p && p.image);

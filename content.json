@@ -29,18 +29,19 @@
     ],
     "photo": "images/megan-212.jpg"
   },
+  "reviews_title": "what my grads are saying",
   "reviews": [
     {
       "quote": "Love them! Really happy with the editing.",
-      "who": "Grad client"
+      "who": "real grad client"
     },
     {
       "quote": "They are gorgeous, thank you so much!",
-      "who": "Grad client"
+      "who": "real grad client"
     },
     {
       "quote": "I love the lighting.",
-      "who": "Grad client"
+      "who": "real grad client"
     }
   ],
   "portfolio_title": "where do you wanna shoot?",
