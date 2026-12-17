@@ -77,6 +77,7 @@ content:
           - { name: show, label: Show it, type: boolean }
           - { name: title, label: Big text, type: string }
           - { name: button, label: Button text, type: string }
+          - { name: art, label: Animated drawing (leave empty to use the video), type: file }
           - { name: video, label: Video (mp4), type: file }
           - { name: poster, label: Still image, type: image }
       - { name: faq_title, label: FAQ heading, type: string }

@@ -191,6 +191,7 @@ footer a{color:var(--rose)}
 .popband h2{color:#fff;font-size:clamp(40px,7vw,80px);margin:0 0 18px;text-shadow:0 3px 0 rgba(0,0,0,.15)}
 .popband .btn{background:#fff;color:var(--navy)}
 @media (prefers-reduced-motion:reduce){.popband video{display:none}}
+.popband.art{display:block;background:var(--cream)!important;color:var(--navy);min-height:0;padding:40px 0 10px}.popband.art::after{display:none}.popband.art video{display:none}.popband.art .popart{display:block;width:100%;max-width:1200px;height:auto;margin:0 auto}.popband.art h2{color:var(--navy);text-shadow:none;margin:0 0 6px}.popband.art .in2{padding:0 20px 30px}.popband.art .btn{background:var(--berry);color:#fff}
 #faq{padding:70px 0;min-height:70vh}
 #faq .qs{max-width:780px;margin:24px auto 0;display:grid;gap:12px}
 #faq details{background:#fff;border-radius:var(--r);padding:18px 22px;box-shadow:0 4px 0 rgba(0,0,156,.08)}
@@ -318,7 +319,7 @@ footer a{color:var(--rose)}
   </section>
 
   <section class="popband" data-popband style="display:none">
-    <video autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+    <video autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><img class="popart" alt="doodle of amelia snapping a pic of grads spraying champagne in front of duke chapel" hidden>
     <div class="in2"><h2 class="fun" data-t="pop_band.title"></h2><a class="btn" href="#book" data-t="pop_band.button"></a></div>
   </section>
   <section id="book">
@@ -459,7 +460,7 @@ function render(C){
   if (T.length) calc();
   document.querySelectorAll("[data-link]").forEach(a => { const v = a.dataset.link.split(".").reduce((o, k) => o && o[k], C); if (v) a.dataset.href = v; });
   document.querySelectorAll("a[data-href]").forEach(a => { a.href = a.dataset.href; a.target = "_blank"; a.rel = "noopener"; });
-  { const pb = C.pop_band; const el = document.querySelector("[data-popband]"); if (pb && pb.show && el) { el.style.display = ""; if (pb.poster) el.style.backgroundImage = "url(" + pb.poster + ")"; const v = el.querySelector("video"); if (pb.poster) v.poster = pb.poster; if (pb.video) v.src = pb.video; } }
+  { const pb = C.pop_band; const el = document.querySelector("[data-popband]"); if (pb && pb.show && el) { el.style.display = ""; if (pb.art) { el.classList.add("art"); const im = el.querySelector(".popart"); im.src = pb.art; im.hidden = false; el.insertBefore(el.querySelector(".in2"), im); } else if (pb.poster) el.style.backgroundImage = "url(" + pb.poster + ")"; const v = el.querySelector("video"); if (pb.art) v.remove(); else { if (pb.poster) v.poster = pb.poster; if (pb.video) v.src = pb.video; } } }
   if (C.booking_link) document.querySelectorAll('a[href="#book"]').forEach(a => { if (!a.closest("#nav") || a.classList.contains("btn")) { a.href = C.booking_link; a.target = "_blank"; a.rel = "noopener"; } });
 
   $("#faqs").innerHTML = (C.faq || []).map(f => "<details><summary>" + esc(f.q) + "</summary><p>" + esc(f.a) + "</p></details>").join(""); if (!(C.faq || []).length) document.querySelector("[data-faq]").style.display = "none";
