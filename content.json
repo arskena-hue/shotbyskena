@@ -522,7 +522,7 @@
         "from": 10,
         "to": 99,
         "one_spot": 60,
-        "multiple_spots": 120,
+        "multiple_spots": 115,
         "early_bird_percent": 5
       }
     ],
