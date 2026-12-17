@@ -3,9 +3,9 @@
   "instagram_handle": "shotbyskena",
   "booking_link": "",
   "hero": {
-    "title_start": "Grad photos that feel like",
+    "title_start": "grad pics that actually feel like",
     "title_fun_word": "you.",
-    "intro": "Candid, bright and a little bit silly. I photograph Duke grads all over campus, from the Chapel to the Gardens, so you get photos of you and your people actually having fun.",
+    "intro": "hi! i shoot duke grads all over campus, from the chapel to the gardens. bring your besties, bring the champagne, and let's get you photos you'll actually want to post.",
     "sticker": "class of 2027",
     "photo_back": "images/megan-228.jpg",
     "photo_front": "images/eliza-306.jpg"
@@ -21,11 +21,11 @@
     "you did it"
   ],
   "about": {
-    "hello": "hi, i'm skena",
-    "title": "You did the hard part. Now let's celebrate.",
+    "hello": "hi, i'm skena!",
+    "title": "you did the hard part. now we celebrate.",
     "paragraphs": [
-      "I've had a camera in my hands since I was little, and I fell completely in love with photography while shooting a documentary about Nash St Tavern, a small-town bar in Hillsborough. That's still how I shoot: real people, real laughs, nothing stiff.",
-      "My grad sessions are relaxed and easy. Bring your friends, bring the champagne, bring the outfit change. I'll guide the poses so you never feel awkward, and catch the candid moments in between."
+      "i've been carrying a camera around since i was little. i really fell in love with it while filming a little documentary about nash st tavern, this tiny bar in hillsborough. ever since, i've cared way more about real moments than perfect poses.",
+      "my sessions are super chill. i'll tell you exactly what to do so you never feel awkward, and i'll catch all the random laughing-in-between stuff too (honestly those end up being everyone's favorites)."
     ],
     "photo": "images/megan-212.jpg"
   },
@@ -43,7 +43,7 @@
       "who": "Grad client"
     }
   ],
-  "portfolio_title": "Pick your spot on campus",
+  "portfolio_title": "where do you wanna shoot?",
   "locations": [
     "Outside Chapel",
     "Chapel Drive",
@@ -441,11 +441,11 @@
   "early_bird": {
     "show": true,
     "title": "early bird 15% off",
-    "text": "Book a solo session or a group of up to 4 by February 14, 2027, and take 15% off.",
+    "text": "book a solo or a group of up to 4 by feb 14, 2027 and get 15% off!",
     "percent": 15,
     "max_group": 4
   },
-  "packages_note": "Every session includes a few sneak-peek edits within 72 hours so you can check the look, and your full gallery within 2 weeks.",
+  "packages_note": "every session comes with a few sneak peeks within 72 hours (so you can post asap) and your full gallery within 2 weeks.",
   "packages": [
     {
       "name": "Classic",
@@ -484,10 +484,10 @@
   "mini": {
     "show": true,
     "title": "grad minis · $35",
-    "text": "5 edited photos in front of Duke Chapel. Quick, cute and perfect for your announcement."
+    "text": "5 edited pics in front of the chapel. quick, cute, and perfect for your grad announcement."
   },
   "groups": {
-    "intro": "The bigger the group, the more everyone saves. Everyone gets their own solo portraits plus group shots, all in one session.",
+    "intro": "the more the merrier, literally. the bigger your group, the less everyone pays, and everybody gets their own solo pics plus group shots.",
     "tiers": [
       {
         "label": "2 to 4 grads",
@@ -514,29 +514,29 @@
   },
   "booking_steps": [
     {
-      "title": "Pick",
-      "text": "Choose your package and a date that works."
+      "title": "pick",
+      "text": "choose your package and a day that works."
     },
     {
-      "title": "Sign",
-      "text": "Agree to the booking policies right in the form."
+      "title": "sign",
+      "text": "agree to the policies right in the form."
     },
     {
-      "title": "Hold",
-      "text": "Pay a 10% deposit to lock in your spot."
+      "title": "hold",
+      "text": "pay a 10% deposit to save your spot."
     },
     {
-      "title": "Shine",
-      "text": "Show up, have fun. Sneak peeks in 72 hours."
+      "title": "shine",
+      "text": "show up and have fun! sneak peeks in 72 hours."
     }
   ],
-  "reply_time": "I reply to every message within a day.",
+  "reply_time": "i answer every message within a day, promise.",
   "policies": [
-    "A 10% deposit holds your date and goes toward your package total.",
-    "Cancellations need at least 24 hours' notice, or the deposit is kept.",
-    "If the weather looks bad, I'll decide whether to reschedule, and you won't lose your deposit.",
-    "5 sneak-peek edits within 72 hours, full gallery within 2 weeks.",
-    "The remaining balance is due before your gallery is delivered."
+    "your 10% deposit saves your date and goes toward your total.",
+    "need to cancel? just give me at least 24 hours' notice, or the deposit is non-refundable.",
+    "if the weather looks iffy, i'll make the call on rescheduling, and you won't lose your deposit.",
+    "5 sneak peeks within 72 hours, full gallery within 2 weeks.",
+    "the rest of your balance is due before i send your gallery."
   ],
-  "footer_line": "Grad photography in Durham, NC · Duke University campus"
+  "footer_line": "duke grad photos in durham, nc"
 }
