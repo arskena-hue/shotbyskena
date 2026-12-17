@@ -1,39 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" fill="none" stroke="#00009C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M66 108 C46 112 40 140 44 166 C47 184 40 198 32 208 C50 208 62 196 66 182 L70 150" fill="#00009C"/>
-  <path d="M70 212 L92 212 L82 248 L66 278 L50 274 L64 244 Z" fill="#fff"/>
-  <path d="M90 212 L108 210 L118 244 L140 264 L130 276 L106 252 Z" fill="#fff"/>
-  <path d="M76 220 L72 244 M100 220 L108 242" stroke-width="2.5"/>
-  <path d="M48 272 C40 276 38 286 44 287 L70 285 C72 280 68 276 64 276 Z" fill="#00009C"/>
-  <path d="M130 270 C128 278 132 285 138 284 L156 278 C158 272 152 268 146 268 Z" fill="#00009C"/>
-  <path d="M66 146 C58 160 62 196 68 214 L110 212 C114 192 112 164 102 148 C92 140 76 140 66 146 Z" fill="#fff"/>
-  <path d="M70 204 L108 202 M70 210 L108 208" stroke-width="2.5"/>
-  <path d="M80 158 c3 3 6 3 9 0 M76 176 c3 3 6 3 9 0 M92 170 c3 3 6 3 9 0 M84 190 c3 3 6 3 9 0 M97 186 c3 3 6 3 9 0" stroke-width="2.5"/>
-  <path d="M68 152 C50 140 46 118 64 92"/>
-  <path d="M102 152 C122 142 128 118 116 92"/>
-  <circle cx="84" cy="118" r="19" fill="#fff"/>
-  <path d="M65 116 C62 96 86 90 100 104 C96 110 84 110 76 102 C74 112 70 122 66 132" fill="#00009C"/>
-  <circle cx="91" cy="117" r="2.4" fill="#00009C" stroke="none"/>
-  <path d="M88 127 C92 131 97 129 99 125" stroke-width="3"/>
-  <path d="M78 122 c2 1.5 5 1.5 7 0" stroke-width="2.5" stroke="#B8124F"/>
-  <path d="M82 137 L83 143" stroke-width="4"/>
-  <path d="M56 30 L120 30 L128 38 L128 80 C128 84 124 86 120 86 L60 86 C54 86 50 82 50 76 L50 38 C50 32 52 30 56 30 Z" fill="#fff"/>
-  <path d="M76 30 L82 12 L106 12 L112 30" fill="#fff"/>
-  <rect x="86" y="18" width="16" height="8" rx="2" stroke-width="3"/>
-  <path d="M56 30 L56 24 L68 24 L68 30" stroke-width="3.5"/>
-  <path d="M50 42 C40 44 40 74 50 78" stroke-width="4"/>
-  <path d="M55 44 l7 0 M55 52 l7 0 M55 60 l7 0" stroke-width="2.5"/>
-  <path d="M128 36 L200 36 L200 80 L128 80" fill="#fff"/>
-  <path d="M140 36 L140 80 M150 36 L150 80" stroke-width="3"/>
-  <path d="M158 38 l0 40 M163 38 l0 40 M168 38 l0 40 M173 38 l0 40" stroke-width="2"/>
-  <path d="M184 36 L184 80" stroke-width="3"/>
-  <path d="M200 30 L222 26 L222 90 L200 86 Z" fill="#fff"/>
-  <ellipse cx="222" cy="58" rx="5" ry="32" stroke-width="3.5"/>
-  <path d="M164 80 L162 90 L176 90 L174 80" stroke-width="3.5"/>
-  <path d="M58 90 C58 80 70 80 72 88" fill="#fff"/>
-  <path d="M108 90 C108 80 120 80 122 88" fill="#fff"/>
-  <path d="M14 294 l10 0 M32 294 l14 0 M56 294 l40 0 M104 294 l8 0 M120 294 l30 0 M160 294 l14 0" stroke-width="4"/>
-  <path d="M18 286 l-3 -14 M24 286 l0 -18 M30 286 l4 -12" stroke-width="3.5"/>
-  <path d="M148 196 c20 -30 40 10 60 -20 c10 -15 20 -5 24 -12" stroke-width="2.5" stroke-dasharray="1 6"/>
-  <path d="M210 112 l0 12 M204 118 l12 0" stroke-width="3" stroke="#B8124F"/>
-  <path d="M26 36 l0 10 M21 41 l10 0" stroke-width="3" stroke="#B8124F"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -18 300 358" fill="none" stroke="#00009C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></defs>
+<g filter="url(#w)">
+  <!-- wide striped pants, walking -->
+  <path d="M74 206 C70 236 60 268 46 300 L72 304 C82 276 92 246 98 222 C104 246 114 272 126 296 L152 290 C138 262 124 232 116 204 Z" fill="#fff"/>
+  <path d="M80 214 C76 242 66 270 56 300 M90 218 C86 246 76 274 66 302 M108 214 C116 240 128 268 138 292 M117 212 C126 238 138 264 146 290" stroke-width="3"/>
+  <!-- sneakers -->
+  <path d="M44 300 C34 304 30 314 36 318 L76 316 C80 310 76 304 70 304 Z" fill="#fff"/>
+  <path d="M36 318 L78 316" stroke-width="6"/>
+  <path d="M126 294 C124 304 128 312 136 312 L168 304 C170 296 164 290 156 290 Z" fill="#fff"/>
+  <path d="M136 312 L170 304" stroke-width="6"/>
+  <!-- sweater -->
+  <path d="M72 144 C64 160 66 188 72 208 L118 206 C122 186 120 160 110 144 C100 138 82 138 72 144 Z" fill="#fff"/>
+  <path d="M72 198 C88 196 104 196 118 196" stroke-width="3"/>
+  <path d="M78 204 l0 -6 M86 204 l0 -7 M95 204 l1 -7 M104 203 l0 -6 M112 203 l0 -6" stroke-width="2.5"/>
+  <!-- puffy spotted sleeves + arms up -->
+  <path d="M74 148 C56 142 48 118 58 88 L72 90 C68 112 74 130 84 140" fill="#fff"/>
+  <path d="M108 148 C128 144 134 120 126 88 L112 90 C118 112 112 130 102 140" fill="#fff"/>
+  <path d="M60 126 l0 .1 M62 106 l0 .1 M70 136 l0 .1 M120 128 l0 .1 M118 104 l0 .1 M112 134 l0 .1 M124 112 l0 .1" stroke-width="5"/>
+<g transform="translate(90 118) scale(1.2) translate(-90 -118)">  <!-- small head, 3/4 view -->
+  <path d="M84 106 C94 104 104 110 104 122 C104 132 96 138 88 136 C80 134 76 126 77 118 C78 112 80 108 84 106 Z" fill="#fff"/>
+  <path d="M76 128 C68 126 66 118 70 112 C66 106 70 98 78 98 C80 92 88 90 94 94 C100 90 108 94 108 100 C112 102 110 108 106 110 C102 106 96 108 94 104 C90 108 84 106 84 112 C82 118 84 124 80 128 Z" fill="#00009C"/>
+  <path d="M74 130 c-4 -2 -6 -6 -4 -10 M80 134 c-5 0 -8 -4 -7 -8 M72 112 c-4 -2 -4 -8 0 -10 M100 96 c3 -4 8 -3 9 1" stroke-width="3.5"/>
+  <path d="M70 108 a4 4 0 1 1 6 -4 M82 96 a4 4 0 1 1 7 -2 M96 94 a4 4 0 1 1 7 1" stroke="#fff" stroke-width="2"/>
+  <circle cx="96" cy="120" r="2" fill="#00009C" stroke="none"/>
+  <path d="M103 122 l3 3 l-3 1" stroke-width="2.5"/>
+  <path d="M93 130 C96 132 99 131 101 129" stroke-width="2.5"/>
+  <path d="M86 126 c2 1 4 1 6 0" stroke="#B8124F" stroke-width="2.5"/>
+</g>
+  <path d="M88 137 L90 143" stroke-width="4"/>
+<g transform="translate(0 -14)">  <!-- comically large camera (a7 body + 70-200 lens) -->
+  <path d="M44 30 C70 27 110 28 140 30 L146 38 L146 96 C146 101 142 103 136 103 L50 104 C42 104 38 100 38 94 L38 40 C38 33 40 30 44 30 Z" fill="#fff"/>
+  <path d="M78 30 L86 8 L118 9 L124 30" fill="#fff"/>
+  <path d="M92 14 C100 14 108 14 112 15 L112 24 L92 24 Z" stroke-width="3"/>
+  <path d="M46 30 L46 22 L62 22 L62 30" stroke-width="3.5"/>
+  <path d="M38 44 C24 48 24 88 38 94" stroke-width="5"/>
+  <path d="M44 48 l10 0 M44 58 l10 .5 M44 68 l10 0" stroke-width="2.5"/>
+  <path d="M126 40 c6 0 10 4 10 8" stroke-width="2.5"/>
+  <path d="M146 34 C190 33 230 34 250 35 L251 97 C220 99 186 99 146 98" fill="#fff"/>
+  <path d="M160 34 L160 98 M170 34 L171 98" stroke-width="3"/>
+  <path d="M180 37 l0 58 M186 37 l.5 58 M192 37 l0 58 M198 37 l.5 58 M204 37 l0 58" stroke-width="2"/>
+  <path d="M220 35 L221 97" stroke-width="3"/>
+  <path d="M251 28 L280 22 C282 50 282 82 281 108 L251 102 Z" fill="#fff"/>
+  <path d="M281 24 C290 40 290 92 281 108" stroke-width="3.5"/>
+  <path d="M190 98 L188 112 L206 112 L204 98" stroke-width="3.5"/>
+  <!-- hands -->
+  <path d="M58 104 C56 94 72 92 76 102" fill="#fff"/>
+  <path d="M108 104 C108 94 124 92 126 102" fill="#fff"/>
+</g>
+  <!-- ground + grass + dotted path -->
+  <path d="M8 330 l8 0 M24 330 l6 0 M40 330 l10 0 M60 330 l40 0 M110 330 l8 0 M128 330 l30 0 M168 330 l8 0 M186 330 l20 0" stroke-width="4"/>
+  <path d="M18 322 l-4 -16 M24 322 l1 -20 M30 322 l5 -13" stroke-width="3.5"/>
+  <path d="M160 250 c16 -22 30 8 46 -14 c10 -14 22 -4 30 -14 c8 -10 16 -6 22 -12" stroke-width="2" stroke-dasharray="1 6"/>
+  <path d="M232 150 l0 12 M226 156 l12 0" stroke-width="3" stroke="#B8124F"/>
+  <path d="M18 70 l0 10 M13 75 l10 0" stroke-width="3" stroke="#B8124F"/>
+</g>
 </svg>
