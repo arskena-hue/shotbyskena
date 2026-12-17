@@ -132,7 +132,7 @@ dialog::backdrop{background:transparent}
 .tag{position:absolute;top:-16px;right:20px;background:var(--berry);color:#fff;padding:6px 16px;border-radius:999px;font-size:20px;transform:rotate(4deg)}
 .bloom{display:flex;align-items:center;gap:18px;background:var(--blush);border:2px dashed var(--rose);border-radius:var(--r);padding:18px 24px;margin:0 0 24px}.bloom .petal{font-size:46px;color:var(--berry);line-height:1;animation:spin 12s linear infinite}.bloom .fun{font-size:28px;color:var(--berry)}.bloom p{margin:4px 0 0;color:var(--ink)}.bloom .btn{margin-left:auto;white-space:nowrap;flex:none;padding-left:24px;padding-right:24px;width:auto}@media(max-width:700px){.bloom{flex-wrap:wrap}.bloom .btn{margin-left:0}}
 .card .btn{margin-top:auto}
-.ebb{display:inline-block;align-self:flex-start;background:var(--blush);color:var(--berry);font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;transform:rotate(-2deg);box-shadow:0 3px 0 rgba(184,58,94,.18)}.card.fave .ebb{background:var(--berry);color:#fff}.tier .ebb{grid-column:1/-1;justify-self:start;font-size:13px;padding:4px 10px}.calc .ebline{margin:10px 0 0}.res .ebres{background:var(--blush);outline:2px dashed var(--berry)}.res .ebres strong{color:var(--berry)}
+.ebb{display:inline-block;align-self:flex-start;background:var(--blush);color:var(--berry);font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;transform:rotate(-2deg);box-shadow:0 3px 0 rgba(184,58,94,.18)}.card.fave .ebb{background:var(--berry);color:#fff}.tier .ebb{grid-column:1/-1;justify-self:start;font-size:13px;padding:4px 10px}.calc .ebline{margin:10px 0 0}.res .ebres{background:var(--blush);outline:2px dashed var(--berry)}.res .ebres strong{color:var(--berry)}.ebres em{font-style:normal;font-weight:800;color:var(--berry)}
 .card.fave .btn{background:var(--berry)}.card.fave .btn:hover{background:#fff;color:var(--navy)}
 .mini{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--rose);border-radius:var(--r);padding:22px 28px}
 .mini .fun{font-size:30px;color:var(--navy)}
@@ -275,7 +275,6 @@ footer a{color:var(--rose)}
   <section id="groups">
     <div class="wrap gwrap">
       <div class="reveal">
-        <div class="eb" data-eb style="display:none"><span class="fun" data-t="early_bird.title"></span><p data-t="early_bird.text"></p></div>
         <div class="rel"><span class="kicker fun" style="color:#fff">bring the crew</span>
         <h2>group sessions</h2><span class="stk hide-sm" style="left:330px;top:4px;transform:rotate(8deg)" aria-hidden="true"><svg><use href="#d-chapel"/></svg></span><span class="stk berry hide-sm" style="left:420px;top:-26px;transform:rotate(-14deg)" aria-hidden="true"><svg><use href="#d-cap"/></svg></span></div>
         <p style="margin-top:14px;font-size:18px" data-t="groups.intro"></p>
@@ -291,8 +290,8 @@ footer a{color:var(--rose)}
         <div class="res">
           <div><span>Per person</span><strong id="pp"></strong></div>
           <div><span>Group total</span><strong id="tot"></strong></div>
-          <div class="ebres" data-ebres style="display:none"><span>Per person with early bird</span><strong id="ebpp"></strong></div>
-          <div class="ebres" data-ebres style="display:none"><span>Group total with early bird</span><strong id="ebtot"></strong></div>
+          <div class="ebres" data-ebres style="display:none"><span>Per person, early bird <em id="ebp1"></em></span><strong id="ebpp"></strong></div>
+          <div class="ebres" data-ebres style="display:none"><span>Total, early bird <em id="ebp2"></em></span><strong id="ebtot"></strong></div>
         </div>
         <p class="ebline" id="ebline" style="display:none"><span class="ebb" id="ebcalc"></span></p>
         <p class="save" id="save"></p>
@@ -404,7 +403,7 @@ function render(C){
 
   // packages
   const EB = !!(C.early_bird && C.early_bird.show), EBpct = +(C.early_bird && C.early_bird.percent) || 15, EBmax = +(C.early_bird && C.early_bird.max_group) || 5, ebp = x => x * (1 - EBpct / 100), tpct = x => (x && x.early_bird_percent != null) ? +x.early_bird_percent : (x && x.from <= EBmax ? EBpct : 0);
-  $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div>" + (EB ? '<span class="ebb">with early bird ' + money(ebp(k.price)) + "</span>" : "") + "<ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book"' + (k.booking_link ? ' data-href="' + esc(k.booking_link) + '"' : "") + '>Book ' + esc(k.name) + "</a></article>").join("");
+  $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div>" + (EB ? '<span class="ebb">early bird ' + money(ebp(k.price)) + " · -" + EBpct + "%</span>" : "") + "<ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book"' + (k.booking_link ? ' data-href="' + esc(k.booking_link) + '"' : "") + '>Book ' + esc(k.name) + "</a></article>").join("");
   document.querySelectorAll("[data-bloom]").forEach(e => e.style.display = C.bloom && C.bloom.show ? "" : "none");
   document.querySelectorAll("[data-eb]").forEach(e => e.style.display = C.early_bird && C.early_bird.show ? "" : "none");
   $("#mini").style.display = C.mini && C.mini.show ? "" : "none";
@@ -418,11 +417,11 @@ function render(C){
     $("#pp").textContent = money(per); $("#tot").textContent = money(per * n);
     const base = multi ? T[0].multiple_spots : T[0].one_spot, next = T.find(x => x.from > n);
     $("#save").textContent = per < base ? "Everyone saves " + money(base - per) + " compared to small-group pricing." : next ? "Add " + (next.from - n) + " more to unlock the group discount." : "";
-    $("#tiers").innerHTML = '<div class="tier head2"><span>Group size</span><span>One spot</span><span>Multiple spots</span></div>' + T.map(x => '<div class="tier' + (x === t ? " on" : "") + '"><span>' + esc(x.label) + "</span><b>" + money(x.one_spot) + "</b><b>" + money(x.multiple_spots) + "</b>" + (EB && tpct(x) > 0 ? '<span class="ebb">early bird ' + tpct(x) + "% off: " + money(x.one_spot * (1 - tpct(x) / 100)) + " / " + money(x.multiple_spots * (1 - tpct(x) / 100)) + "</span>" : "") + "</div>").join("");
+    $("#tiers").innerHTML = '<div class="tier head2"><span>Group size</span><span>One spot</span><span>Multiple spots</span></div>' + T.map(x => '<div class="tier' + (x === t ? " on" : "") + '"><span>' + esc(x.label) + "</span><b>" + money(x.one_spot) + "</b><b>" + money(x.multiple_spots) + "</b>" + (EB && tpct(x) > 0 ? '<span class="ebb">-' + tpct(x) + "%: " + money(x.one_spot * (1 - tpct(x) / 100)) + " / " + money(x.multiple_spots * (1 - tpct(x) / 100)) + "</span>" : "") + "</div>").join("");
     const P = tpct(t), ebOn = EB && P > 0, eb = v => v * (1 - P / 100);
     document.querySelectorAll("[data-ebres]").forEach(e => e.style.display = ebOn ? "" : "none");
     $("#ebline").style.display = EB ? "" : "none";
-    if (ebOn) { $("#ebpp").textContent = money(eb(per)); $("#ebtot").textContent = money(eb(per) * n); } if (EB) $("#ebcalc").textContent = ebOn ? "early bird special: " + P + "% off, you save " + money((per - eb(per)) * n) : "no early bird for this group size";
+    if (ebOn) { $("#ebpp").textContent = money(eb(per)); $("#ebtot").textContent = money(eb(per) * n); } $("#ebline").style.display = "none"; if (ebOn) { $("#ebp1").textContent = $("#ebp2").textContent = "(-" + P + "%)"; }
     $("#one").setAttribute("aria-pressed", !multi); $("#multi").setAttribute("aria-pressed", multi);
   }
   $("#minus").addEventListener("click", () => { n = Math.max(2, n - 1); calc(); });
