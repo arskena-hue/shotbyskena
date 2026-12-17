@@ -106,7 +106,7 @@ dialog::backdrop{background:transparent}
 .card.fave li::before{background:var(--berry)}
 .tag{position:absolute;top:-16px;right:20px;background:var(--berry);color:#fff;padding:6px 16px;border-radius:999px;font-size:20px;transform:rotate(4deg)}
 .card .btn{margin-top:auto}
-.ebb{display:inline-block;align-self:flex-start;background:var(--blush);color:var(--berry);font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;transform:rotate(-2deg);box-shadow:0 3px 0 rgba(184,58,94,.18)}.card.fave .ebb{background:var(--berry);color:#fff}.tier .ebb{grid-column:1/-1;justify-self:start;font-size:13px;padding:4px 10px}.calc .ebline{margin:10px 0 0}.res .ebres strong{color:var(--berry)}
+.ebb{display:inline-block;align-self:flex-start;background:var(--blush);color:var(--berry);font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;transform:rotate(-2deg);box-shadow:0 3px 0 rgba(184,58,94,.18)}.card.fave .ebb{background:var(--berry);color:#fff}.tier .ebb{grid-column:1/-1;justify-self:start;font-size:13px;padding:4px 10px}.calc .ebline{margin:10px 0 0}.res .ebres{background:var(--blush);outline:2px dashed var(--berry)}.res .ebres strong{color:var(--berry)}
 .card.fave .btn{background:var(--berry)}.card.fave .btn:hover{background:#fff;color:var(--navy)}
 .mini{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--rose);border-radius:var(--r);padding:22px 28px}
 .mini .fun{font-size:30px;color:var(--navy)}
@@ -246,15 +246,15 @@ footer a{color:var(--rose)}
       <div class="calc reveal">
         <h3>How much for your group?</h3>
         <label id="ql" for="rng">How many grads?</label>
-        <div class="num"><button id="minus" aria-label="One fewer">−</button><output id="cnt" aria-live="polite">6</output><button id="plus" aria-label="One more">+</button></div>
-        <input type="range" id="rng" min="2" max="20" value="6">
+        <div class="num"><button id="minus" aria-label="One fewer">−</button><output id="cnt" aria-live="polite">4</output><button id="plus" aria-label="One more">+</button></div>
+        <input type="range" id="rng" min="2" max="20" value="4">
         <label id="ll">Locations</label>
         <div class="seg" role="group" aria-labelledby="ll"><button id="one" aria-pressed="true">One spot</button><button id="multi" aria-pressed="false">Multiple spots</button></div>
         <div class="res">
           <div><span>Per person</span><strong id="pp"></strong></div>
           <div><span>Group total</span><strong id="tot"></strong></div>
-          <div class="ebres" data-ebres style="display:none"><span>Early bird per person</span><strong id="ebpp"></strong></div>
-          <div class="ebres" data-ebres style="display:none"><span>Early bird total</span><strong id="ebtot"></strong></div>
+          <div class="ebres" data-ebres style="display:none"><span>Per person with early bird</span><strong id="ebpp"></strong></div>
+          <div class="ebres" data-ebres style="display:none"><span>Group total with early bird</span><strong id="ebtot"></strong></div>
         </div>
         <p class="ebline" id="ebline" style="display:none"><span class="ebb" id="ebcalc"></span></p>
         <p class="save" id="save"></p>
@@ -371,7 +371,7 @@ function render(C){
 
   // groups
   const T = (C.groups.tiers || []).slice().sort((a, b) => a.from - b.from);
-  let n = 6, multi = false;
+  let n = 4, multi = false;
   function calc(){
     const t = T.find(t => n >= t.from && n <= t.to) || T[T.length - 1], per = multi ? t.multiple_spots : t.one_spot;
     $("#cnt").textContent = n; $("#rng").value = n;
@@ -381,8 +381,8 @@ function render(C){
     $("#tiers").innerHTML = '<div class="tier head2"><span>Group size</span><span>One spot</span><span>Multiple spots</span></div>' + T.map(x => '<div class="tier' + (x === t ? " on" : "") + '"><span>' + esc(x.label) + "</span><b>" + money(x.one_spot) + "</b><b>" + money(x.multiple_spots) + "</b>" + (EB && x.from <= EBmax ? '<span class="ebb">with early bird' + (x.to > EBmax ? " (" + (x.from === EBmax ? "" : x.from + " to ") + EBmax + " grads)" : "") + ": " + money(ebp(x.one_spot)) + " / " + money(ebp(x.multiple_spots)) + "</span>" : "") + "</div>").join("");
     const ebOn = EB && n <= EBmax;
     document.querySelectorAll("[data-ebres]").forEach(e => e.style.display = ebOn ? "" : "none");
-    $("#ebline").style.display = ebOn ? "" : "none";
-    if (ebOn) { $("#ebpp").textContent = money(ebp(per)); $("#ebtot").textContent = money(ebp(per) * n); $("#ebcalc").textContent = "early bird " + EBpct + "% off for groups up to " + EBmax; }
+    $("#ebline").style.display = EB ? "" : "none";
+    if (ebOn) { $("#ebpp").textContent = money(ebp(per)); $("#ebtot").textContent = money(ebp(per) * n); } if (EB) $("#ebcalc").textContent = ebOn ? "early bird special: " + EBpct + "% off, you save " + money((per - ebp(per)) * n) : "early bird " + EBpct + "% off is for groups of " + EBmax + " or fewer";
     $("#one").setAttribute("aria-pressed", !multi); $("#multi").setAttribute("aria-pressed", multi);
   }
   $("#minus").addEventListener("click", () => { n = Math.max(2, n - 1); calc(); });
