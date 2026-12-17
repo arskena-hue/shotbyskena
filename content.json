@@ -566,6 +566,10 @@
   "faq_title": "questions? i got you",
   "faq": [
     {
+      "q": "when's the best time to book?",
+      "a": "asap! book by feb 14 for early bird pricing. spring + cherry blossom dates go fast, and golden hour slots are the first to fill."
+    },
+    {
       "q": "what should i wear?",
       "a": "whatever makes you feel like you! cap + gown for sure, plus an outfit or two. classic = 1 outfit, signature = up to 2, deluxe = as many as you want."
     },
@@ -580,6 +584,18 @@
     {
       "q": "when do i get my photos?",
       "a": "5 sneak peeks within 72 hours, then your full gallery online within 2 weeks."
+    },
+    {
+      "q": "how many photos do i get?",
+      "a": "20+ with classic, 40+ with signature, 60+ with deluxe. all edited, all yours."
+    },
+    {
+      "q": "will i get my deposit back if i cancel?",
+      "a": "yes, if you cancel at least 72 hours before. a small processing fee comes out of it, and the rest is yours. under 72 hours, the deposit stays with me."
+    },
+    {
+      "q": "how do group sessions work?",
+      "a": "book one group session for everyone. the price per person drops as your group grows, and everyone gets solos + group shots."
     },
     {
       "q": "where do we meet?",
