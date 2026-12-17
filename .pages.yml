@@ -79,11 +79,13 @@ content:
           - { name: name, label: Name, type: string }
           - { name: price, label: Price ($), type: number }
           - { name: favorite, label: Mark as fave, type: boolean }
+          - { name: booking_link, label: Booking link (Cal.com), type: string }
           - { name: includes, label: What's included, type: string, list: true }
       - name: mini
         label: Grad minis
         type: object
         fields:
+          - { name: booking_link, label: Booking link (Cal.com), type: string }
           - { name: show, label: Show minis, type: boolean }
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: text }
@@ -91,6 +93,7 @@ content:
         label: Group pricing
         type: object
         fields:
+          - { name: booking_link, label: Booking link (Cal.com), type: string }
           - { name: intro, label: Intro text, type: text }
           - name: tiers
             label: Price tiers

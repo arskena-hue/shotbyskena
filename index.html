@@ -267,7 +267,7 @@ footer a{color:var(--rose)}
       <div class="pk" id="pk"></div>
       <div class="mini reveal" id="mini">
         <div><span class="fun" data-t="mini.title"></span><p data-t="mini.text"></p></div>
-        <a class="btn" href="#book">Grab a mini</a>
+        <a class="btn" href="#book" data-link="mini.booking_link">Grab a mini</a>
       </div>
     </div>
   </section>
@@ -296,7 +296,7 @@ footer a{color:var(--rose)}
         </div>
         <p class="ebline" id="ebline" style="display:none"><span class="ebb" id="ebcalc"></span></p>
         <p class="save" id="save"></p>
-        <a class="btn" href="#book" style="margin-top:10px;width:100%">Book for my group</a>
+        <a class="btn" href="#book" data-link="groups.booking_link" style="margin-top:10px;width:100%">Book for my group</a>
       </div>
     </div>
   </section>
@@ -404,7 +404,7 @@ function render(C){
 
   // packages
   const EB = !!(C.early_bird && C.early_bird.show), EBpct = +(C.early_bird && C.early_bird.percent) || 15, EBmax = +(C.early_bird && C.early_bird.max_group) || 5, ebp = x => x * (1 - EBpct / 100);
-  $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div>" + (EB ? '<span class="ebb">with early bird ' + money(ebp(k.price)) + "</span>" : "") + "<ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book">Book ' + esc(k.name) + "</a></article>").join("");
+  $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div>" + (EB ? '<span class="ebb">with early bird ' + money(ebp(k.price)) + "</span>" : "") + "<ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book"' + (k.booking_link ? ' data-href="' + esc(k.booking_link) + '"' : "") + '>Book ' + esc(k.name) + "</a></article>").join("");
   document.querySelectorAll("[data-bloom]").forEach(e => e.style.display = C.bloom && C.bloom.show ? "" : "none");
   document.querySelectorAll("[data-eb]").forEach(e => e.style.display = C.early_bird && C.early_bird.show ? "" : "none");
   $("#mini").style.display = C.mini && C.mini.show ? "" : "none";
@@ -431,6 +431,8 @@ function render(C){
   $("#one").addEventListener("click", () => { multi = false; calc(); });
   $("#multi").addEventListener("click", () => { multi = true; calc(); });
   if (T.length) calc();
+  document.querySelectorAll("[data-link]").forEach(a => { const v = a.dataset.link.split(".").reduce((o, k) => o && o[k], C); if (v) a.dataset.href = v; });
+  document.querySelectorAll("a[data-href]").forEach(a => { a.href = a.dataset.href; a.target = "_blank"; a.rel = "noopener"; });
   if (C.booking_link) document.querySelectorAll('a[href="#book"]').forEach(a => { if (!a.closest("#nav") || a.classList.contains("btn")) { a.href = C.booking_link; a.target = "_blank"; a.rel = "noopener"; } });
 
   $("#steps").innerHTML = (C.booking_steps || []).map((s, i) => '<div class="step reveal"><span class="n fun">' + (i + 1) + "</span><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p></div>").join("");

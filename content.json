@@ -463,7 +463,8 @@
         "1 location",
         "1 outfit",
         "20+ edited photos"
-      ]
+      ],
+      "booking_link": "https://cal.com/amelia-skena-hfntbu/classic-grad-session"
     },
     {
       "name": "Signature",
@@ -474,7 +475,8 @@
         "2 locations",
         "Up to 2 outfits",
         "40+ edited photos"
-      ]
+      ],
+      "booking_link": "https://cal.com/amelia-skena-hfntbu/signature-grad-session"
     },
     {
       "name": "Deluxe",
@@ -485,13 +487,15 @@
         "As many spots as we can fit",
         "Unlimited outfits",
         "60+ edited photos"
-      ]
+      ],
+      "booking_link": "https://cal.com/amelia-skena-hfntbu/deluxe-grad-session"
     }
   ],
   "mini": {
     "show": true,
     "title": "grad minis · $35",
-    "text": "5 edited pics in front of the chapel. quick, cute, and perfect for your grad announcement."
+    "text": "5 edited pics in front of the chapel. quick, cute, and perfect for your grad announcement.",
+    "booking_link": "https://cal.com/amelia-skena-hfntbu/grad-mini"
   },
   "groups": {
     "intro": "the more the merrier, literally. the bigger your group, the less everyone pays, and everybody gets their own solo pics plus group shots.",
@@ -517,7 +521,8 @@
         "one_spot": 50,
         "multiple_spots": 100
       }
-    ]
+    ],
+    "booking_link": "https://cal.com/amelia-skena-hfntbu/group-grad-session"
   },
   "booking_steps": [
     {
