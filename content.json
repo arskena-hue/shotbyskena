@@ -521,7 +521,7 @@
         "label": "10+ grads",
         "from": 10,
         "to": 99,
-        "one_spot": 50,
+        "one_spot": 60,
         "multiple_spots": 100,
         "early_bird_percent": 5
       }
