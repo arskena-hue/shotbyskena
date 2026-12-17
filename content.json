@@ -5,7 +5,7 @@
   "hero": {
     "title_start": "grad pics that actually feel like",
     "title_fun_word": "you.",
-    "intro": "hi! i shoot duke grads all over campus, from the chapel to the gardens. bring your besties, bring the champagne, and let's get you photos you'll actually want to post.",
+    "intro": "duke grad pics all over campus. bring your besties, bring the bubbly 🥂",
     "sticker": "class of 2027",
     "photo_back": "images/megan-228.jpg",
     "photo_front": "images/eliza-306.jpg"
@@ -24,8 +24,8 @@
     "hello": "hi, i'm amelia!",
     "title": "you did the hard part. now we celebrate.",
     "paragraphs": [
-      "i've been carrying a camera around since i was little. i really fell in love with it while filming a little documentary about nash st tavern, this tiny bar in hillsborough. ever since, i've cared way more about real moments than perfect poses.",
-      "my sessions are super chill. i'll tell you exactly what to do so you never feel awkward, and i'll catch all the random laughing-in-between stuff too (honestly those end up being everyone's favorites)."
+      "i fell in love with photography filming a little doc about nash st tavern in hillsborough. now i'm all about real moments over perfect poses.",
+      "sessions are super chill. i'll tell you exactly what to do, and catch the laughing-in-between stuff too (those end up being everyone's faves)."
     ],
     "photo": "images/megan-212.jpg"
   },
@@ -48,7 +48,7 @@
   "bloom": {
     "show": true,
     "title": "cherry blossom season is coming 🌸",
-    "text": "duke's cherry trees by the chapel and along chapel drive usually bloom mid to late march (each tree only lasts about a week!), then tulips and azaleas take over in april. those dates go fast, so grab yours early.",
+    "text": "chapel cherry blossoms peak mid to late march, then tulips + azaleas in april. these dates go fast!",
     "button": "save a bloom date"
   },
   "locations": [
@@ -448,11 +448,11 @@
   "early_bird": {
     "show": true,
     "title": "early bird 15% off",
-    "text": "book a solo or a group of up to 4 by feb 14, 2027 and get 15% off! sessions start feb 15, so book early and shoot anytime this spring.",
+    "text": "solos + groups up to 4. book by feb 14, shoot anytime this spring.",
     "percent": 15,
     "max_group": 4
   },
-  "packages_note": "every session comes with a few sneak peeks within 72 hours (so you can post asap) and your full gallery within 2 weeks.",
+  "packages_note": "sneak peeks in 72 hours, full gallery in 2 weeks.",
   "packages": [
     {
       "name": "Classic",
@@ -484,11 +484,10 @@
       "favorite": true,
       "includes": [
         "Up to 2 hours",
-        "As many spots as we can fit",
-        "Unlimited outfits",
+        "Unlimited spots + outfits",
         "60+ edited photos",
-        "complimentary champagne 🥂",
-        "bring your friends to one spot for group pics (solos are just for you)"
+        "free champagne 🥂",
+        "friends join at 1 spot"
       ],
       "booking_link": "https://cal.com/amelia-skena-hfntbu/deluxe-grad-session"
     }
@@ -496,11 +495,11 @@
   "mini": {
     "show": true,
     "title": "grad minis · $35",
-    "text": "5 edited pics in front of the chapel. quick, cute, and perfect for your grad announcement.",
+    "text": "5 edited pics at the chapel. perfect for announcements.",
     "booking_link": "https://cal.com/amelia-skena-hfntbu/grad-mini"
   },
   "groups": {
-    "intro": "the more the merrier, literally. the bigger your group, the less everyone pays, and everybody gets their own solo pics plus group shots.",
+    "intro": "bigger group, lower price. everyone gets solos + group shots.",
     "tiers": [
       {
         "label": "2 to 4 grads",
@@ -529,29 +528,28 @@
   "booking_steps": [
     {
       "title": "pick",
-      "text": "choose your package and a day that works."
+      "text": "package + date."
     },
     {
       "title": "sign",
-      "text": "agree to the policies right in the form."
+      "text": "agree to the policies."
     },
     {
       "title": "hold",
-      "text": "pay a 10% deposit to save your spot."
+      "text": "pay your deposit."
     },
     {
       "title": "shine",
-      "text": "show up and have fun! sneak peeks in 72 hours."
+      "text": "have fun! peeks in 72 hrs."
     }
   ],
-  "reply_time": "i answer every message within a day, promise.",
+  "reply_time": "i reply within a day, promise.",
   "policies": [
-    "your 10% deposit saves your date and goes toward your total. groups pay a flat deposit by session length: $25 for 1 hr, $40 for 1.5 hrs, $50 for 2 hrs.",
-    "plans change, i get it! reschedule for free anytime up to 7 days before your session. with less than 7 days' notice, it's just a 5% fee of your package price.",
-    "need to cancel? just give me at least 72 hours' notice, or the deposit is non-refundable.",
-    "if the weather looks iffy, i'll make the call on rescheduling, and you won't lose your deposit.",
-    "5 sneak peeks within 72 hours, full gallery within 2 weeks.",
-    "the rest of your balance is due before i send your gallery."
+    "10% deposit saves your date (groups: $25 / $40 / $50 by length). it goes toward your total.",
+    "free reschedule up to 7 days out. after that, a 5% fee.",
+    "cancel 72+ hours ahead or the deposit is non-refundable.",
+    "bad weather? i'll reschedule you, deposit safe.",
+    "balance is due before your gallery."
   ],
   "footer_line": "duke grad photos in durham, nc"
 }
