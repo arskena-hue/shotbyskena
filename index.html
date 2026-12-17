@@ -115,6 +115,7 @@ dialog::backdrop{background:transparent}
 .card.fave h3,.card.fave .price{color:#fff}
 .card.fave li::before{background:var(--berry)}
 .tag{position:absolute;top:-16px;right:20px;background:var(--berry);color:#fff;padding:6px 16px;border-radius:999px;font-size:20px;transform:rotate(4deg)}
+.bloom{display:flex;align-items:center;gap:18px;background:var(--blush);border:2px dashed var(--rose);border-radius:var(--r);padding:18px 24px;margin:0 0 24px}.bloom .petal{font-size:46px;color:var(--berry);line-height:1;animation:spin 12s linear infinite}.bloom .fun{font-size:28px;color:var(--berry)}.bloom p{margin:4px 0 0;color:var(--ink)}.bloom .btn{margin-left:auto;white-space:nowrap;flex:none;padding-left:24px;padding-right:24px;width:auto}@media(max-width:700px){.bloom{flex-wrap:wrap}.bloom .btn{margin-left:0}}
 .card .btn{margin-top:auto}
 .ebb{display:inline-block;align-self:flex-start;background:var(--blush);color:var(--berry);font-weight:800;font-size:14px;padding:5px 12px;border-radius:999px;transform:rotate(-2deg);box-shadow:0 3px 0 rgba(184,58,94,.18)}.card.fave .ebb{background:var(--berry);color:#fff}.tier .ebb{grid-column:1/-1;justify-self:start;font-size:13px;padding:4px 10px}.calc .ebline{margin:10px 0 0}.res .ebres{background:var(--blush);outline:2px dashed var(--berry)}.res .ebres strong{color:var(--berry)}
 .card.fave .btn{background:var(--berry)}.card.fave .btn:hover{background:#fff;color:var(--navy)}
@@ -225,6 +226,7 @@ footer a{color:var(--rose)}
         <div><span class="kicker fun">the photos</span><h2 data-t="portfolio_title"></h2></div>
         <div class="chips" role="group" aria-label="Filter photos by location" id="chips"></div>
       </div>
+      <div class="bloom" data-bloom style="display:none"><span class="petal" aria-hidden="true">✿</span><div><span class="fun" data-t="bloom.title"></span><p data-t="bloom.text"></p></div><a class="btn" href="#book" data-t="bloom.button"></a></div>
       <div class="grid" id="grid"></div>
       <div class="more"><button class="btn alt" id="more">show me more</button></div>
     </div>
@@ -377,6 +379,7 @@ function render(C){
   // packages
   const EB = !!(C.early_bird && C.early_bird.show), EBpct = +(C.early_bird && C.early_bird.percent) || 15, EBmax = +(C.early_bird && C.early_bird.max_group) || 5, ebp = x => x * (1 - EBpct / 100);
   $("#pk").innerHTML = (C.packages || []).map(k => '<article class="card reveal' + (k.favorite ? " fave" : "") + '">' + (k.favorite ? '<span class="tag fun">fave</span>' : "") + "<h3>" + esc(k.name) + '</h3><div class="price">' + money(k.price) + "</div>" + (EB ? '<span class="ebb">with early bird ' + money(ebp(k.price)) + "</span>" : "") + "<ul>" + (k.includes || []).map(x => "<li>" + esc(x) + "</li>").join("") + '</ul><a class="btn" href="#book">Book ' + esc(k.name) + "</a></article>").join("");
+  document.querySelectorAll("[data-bloom]").forEach(e => e.style.display = C.bloom && C.bloom.show ? "" : "none");
   document.querySelectorAll("[data-eb]").forEach(e => e.style.display = C.early_bird && C.early_bird.show ? "" : "none");
   $("#mini").style.display = C.mini && C.mini.show ? "" : "none";
 

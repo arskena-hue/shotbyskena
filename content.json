@@ -45,6 +45,12 @@
     }
   ],
   "portfolio_title": "where do you wanna shoot?",
+  "bloom": {
+    "show": true,
+    "title": "cherry blossom season is coming 🌸",
+    "text": "duke's cherry trees by the chapel and along chapel drive usually bloom mid to late march (each tree only lasts about a week!), then tulips and azaleas take over in april. those dates go fast, so grab yours early.",
+    "button": "save a bloom date"
+  },
   "locations": [
     "Outside Chapel",
     "Chapel Drive",
