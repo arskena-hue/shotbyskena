@@ -448,7 +448,7 @@
   "early_bird": {
     "show": true,
     "title": "early bird",
-    "text": "book by feb 14 · solos + 2–4 grads -15% · 5–9 -10% · 10+ -5%",
+    "text": "book by feb 14: solos + 2–4 grads -15%, 5–9 -10%, 10+ -5%",
     "percent": 15,
     "max_group": 4
   },
