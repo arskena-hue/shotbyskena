@@ -448,7 +448,7 @@
   "early_bird": {
     "show": true,
     "title": "early bird 15% off",
-    "text": "15% off solos + groups up to 4, 10% off 5 to 9, 5% off 10+. book by feb 14, shoot anytime this spring.",
+    "text": "15% off solos + groups up to 4, 10% off 5 to 9, 5% off 10+. book by feb 14, shoot anytime this spring. your deposit stays the same, and the discount comes off your balance.",
     "percent": 15,
     "max_group": 4
   },
@@ -549,6 +549,7 @@
   "reply_time": "i reply within a day, promise.",
   "policies": [
     "10% deposit saves your date (groups: $25 / $40 / $50 by length). it goes toward your total.",
+    "early bird? your deposit is the regular amount, and i take the discount off your remaining balance.",
     "free reschedule up to 7 days out. after that, a 5% fee.",
     "cancel 72+ hours ahead or the deposit is non-refundable.",
     "bad weather? i'll reschedule you, deposit safe.",
