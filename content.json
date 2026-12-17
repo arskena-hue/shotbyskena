@@ -450,7 +450,7 @@
   "packages": [
     {
       "name": "Classic",
-      "price": 175,
+      "price": 150,
       "favorite": false,
       "includes": [
         "45 minutes",
