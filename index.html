@@ -191,6 +191,14 @@ footer a{color:var(--rose)}
 .popband h2{color:#fff;font-size:clamp(40px,7vw,80px);margin:0 0 18px;text-shadow:0 3px 0 rgba(0,0,0,.15)}
 .popband .btn{background:#fff;color:var(--navy)}
 @media (prefers-reduced-motion:reduce){.popband video{display:none}}
+#faq{padding:70px 0;min-height:70vh}
+#faq .qs{max-width:780px;margin:24px auto 0;display:grid;gap:12px}
+#faq details{background:#fff;border-radius:var(--r);padding:18px 22px;box-shadow:0 4px 0 rgba(0,0,156,.08)}
+#faq summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:12px}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--berry);transition:transform .2s}
+#faq details[open] summary::after{transform:rotate(45deg)}
+#faq details p{margin:10px 0 0}
 </style>
 </head>
 <body>
@@ -211,6 +219,7 @@ footer a{color:var(--rose)}
         <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#groups">Groups</a></li>
+        <li><a href="#faq">FAQ</a></li>
         <li><a class="btn" href="#book">Book a session</a></li>
       </ul>
     </nav>
@@ -334,6 +343,12 @@ footer a{color:var(--rose)}
   </section>
 </main>
 
+<section id="faq" data-faq hidden>
+  <div class="wrap">
+    <div class="head"><div class="rel"><span class="kicker fun">real quick</span><h2 data-t="faq_title"></h2></div></div>
+    <div class="qs" id="faqs"></div>
+  </div>
+</section>
 <footer>
   <div class="wrap bar">
     <div><a class="logo fun" href="#top" data-t="logo_text"></a><p style="margin-top:8px" data-t="footer_line"></p></div>
@@ -446,6 +461,9 @@ function render(C){
   { const pb = C.pop_band; const el = document.querySelector("[data-popband]"); if (pb && pb.show && el) { el.style.display = ""; if (pb.poster) el.style.backgroundImage = "url(" + pb.poster + ")"; const v = el.querySelector("video"); if (pb.poster) v.poster = pb.poster; if (pb.video) v.src = pb.video; } }
   if (C.booking_link) document.querySelectorAll('a[href="#book"]').forEach(a => { if (!a.closest("#nav") || a.classList.contains("btn")) { a.href = C.booking_link; a.target = "_blank"; a.rel = "noopener"; } });
 
+  $("#faqs").innerHTML = (C.faq || []).map(f => "<details><summary>" + esc(f.q) + "</summary><p>" + esc(f.a) + "</p></details>").join(""); if (!(C.faq || []).length) document.querySelector("[data-faq]").style.display = "none";
+  const route = () => { const f = location.hash === "#faq", m = document.getElementById("top"), q = document.querySelector("[data-faq]"); m.hidden = f; q.hidden = !f; if (f) window.scrollTo(0, 0); else if (location.hash) { const t = document.querySelector(location.hash); if (t) setTimeout(() => t.scrollIntoView(), 0); } };
+  window.addEventListener("hashchange", route); route();
   $("#steps").innerHTML = (C.booking_steps || []).map((s, i) => '<div class="step reveal"><span class="n fun">' + (i + 1) + "</span><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p></div>").join("");
   $("#policies").innerHTML = (C.policies || []).map(p => "<li>" + esc(p) + "</li>").join("");
   watch();

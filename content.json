@@ -562,5 +562,32 @@
     "button": "Book your session",
     "video": "images/spray.mp4",
     "poster": "images/spray.jpg"
-  }
+  },
+  "faq_title": "questions? i got you",
+  "faq": [
+    {
+      "q": "what should i wear?",
+      "a": "whatever makes you feel like you! cap + gown for sure, plus an outfit or two. classic = 1 outfit, signature = up to 2, deluxe = as many as you want."
+    },
+    {
+      "q": "can i bring friends, family, or my pet?",
+      "a": "yes! family is always welcome. friends can jump in for group pics at one spot with deluxe, or book a group session together. pets: just ask me first!"
+    },
+    {
+      "q": "what if it rains?",
+      "a": "i'll keep an eye on the weather and make the call. if we need to move it, we reschedule and your deposit is safe."
+    },
+    {
+      "q": "when do i get my photos?",
+      "a": "5 sneak peeks within 72 hours, then your full gallery online within 2 weeks."
+    },
+    {
+      "q": "where do we meet?",
+      "a": "somewhere on duke's campus! i'll text you the exact spot (and where to park) before your session."
+    },
+    {
+      "q": "i'm awkward in pictures, help?",
+      "a": "same lol. i'll tell you exactly what to do the whole time, and the candid laughing ones always end up being the faves."
+    }
+  ]
 }
